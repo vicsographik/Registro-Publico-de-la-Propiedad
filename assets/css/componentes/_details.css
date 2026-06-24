@@ -1,0 +1,24 @@
+/* Limpia el SUMMARY*/
+summary { cursor: pointer; list-style-type:none; display:flex; align-items:center; gap:8px; user-select: none; display:flex; align-items:center; justify-content: space-between;}
+
+/* Muestra/Oculta cuando se Abre/Cierra Details*/
+details .openShow { display:none}           /*Oculto en Details cerrado*/
+details[open] .openShow { display:block;}   /*Mostrado en Details open*/
+details[open] .openHide { display:none;}    /*Oculto en Details open / Mostrado en Details cerrado*/
+
+/* Anima la apertura/cierre del contenido. Requiere details.css*/
+.details__caja { transition:all .3s ease; height:0px; overflow:hidden}
+
+/* Rota la flecha del summary*/
+.details__flecha { transition:all 0.2s; background-image: url(./../../icons-base/chevron--down.svg);
+width: 2rem; height: 2rem; background-repeat: no-repeat;}
+[open] .details__flecha { transform: rotate(-180deg);}
+
+/*Linea entre summary y contenido*/
+.details__hr { border-top:solid 1px var(--neutro400); margin:16px 0;}
+
+
+.details__tit {
+  font-size: 1.25rem;
+  font-weight: 500;
+}

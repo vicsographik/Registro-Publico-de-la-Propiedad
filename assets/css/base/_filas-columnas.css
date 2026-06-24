@@ -1,0 +1,151 @@
+[class*="fila--"] { 
+    --filaColGap:24px;
+    --filaRowGap:28px;
+    display:grid; 
+    column-gap:var(--filaColGap); 
+    row-gap:var(--filaRowGap); 
+    align-items:start;
+    width: 100%;
+    }
+
+.fila--colgap8 { column-gap:8px;}
+.fila--colgap16 { column-gap:16px;}
+.fila--colgap20 { column-gap:20px;}
+.fila--colgap24 { column-gap:24px;}
+.fila--colgap32 { column-gap:32px;}
+.fila--colgap40 { column-gap:40px;}
+
+    /*UL OL*/
+    ol[class^="fila"],
+    ul[class^="fila"] { list-style-type:none; margin:0; padding:0;}
+    .li_celda { display:block;}
+
+    /*MODIFICADORES*/
+    .fila--bordertop,
+    fieldset.fila--bordertop { border-top:solid 1px #CCC; padding-top:2rem;}
+    .fila--alignStart { align-items:start;}
+    .fila--alignEnd { align-items:end;}
+    .fila--stretch {align-items: stretch;}
+
+@media (max-width:767.5px) {
+        /*Responsiva  */
+    [class*="fila--col2"][class*="--resp"],
+    [class*="fila--col4"][class*="--resp"],
+    [class*="fila--col8"][class*="--resp"],
+    [class*="fila--col10"][class*="--resp"] {grid-template-columns:repeat(2,1fr)}
+    [class*="fila--col3"][class*="--resp"],
+    [class*="fila--col6"][class*="--resp"],
+    [class*="fila--col9"][class*="--resp"] {grid-template-columns:repeat(3,1fr)}
+}
+
+
+@media (min-width:768px) {
+    /*COLUMNAS FIJAS*/
+    [class*="fila--col1"] {grid-template-columns:repeat(1,1fr)}
+    [class*="fila--col2"] {grid-template-columns:repeat(2,1fr)}
+    [class*="fila--col3"] {grid-template-columns:repeat(3,1fr)}
+    [class*="fila--col4"] {grid-template-columns:repeat(4,1fr)}
+    [class*="fila--col5"] {grid-template-columns:repeat(5,1fr)}
+    [class*="fila--col6"] {grid-template-columns:repeat(6,1fr)}
+    [class*="fila--col7"] {grid-template-columns:repeat(7,1fr)}
+    [class*="fila--col8"] {grid-template-columns:repeat(8,1fr)}
+    [class*="fila--col9"] {grid-template-columns:repeat(9,1fr)}
+    [class*="fila--col10"] {grid-template-columns:repeat(10,1fr)}
+    [class*="fila--col11"] {grid-template-columns:repeat(11,1fr)}
+    [class*="fila--col12"] {grid-template-columns:repeat(12,1fr)}
+    
+    /*borde vertical*/
+    .fila--bordeV { --filaColGap:3rem;}
+    .fila--bordeV > * { position:relative; height:100%;}
+    .fila--bordeV > *:not(:last-child):after { content:""; position:absolute; right:-1.5rem; top:0; background:var(--neutro400); height:100%; width:1px;}
+
+    .fila--linea > * { position:relative}
+    .fila--linea > *:not(:last-child)::after { content:""; border-right:1px solid #CCC; width:1px; height:100%; right:-.75rem; top: 0; position: absolute;}
+
+    /*COLUMNAS COMBINADAS - 1 columna = 8.33% */
+    .fila--mix-3-3-6 { 
+        grid-template-columns:
+        calc( 24.6% - ( var(--filaColGap) * .5 ) ) /*1/2 rem*/
+        calc( 24.6% - ( var(--filaColGap) * .66 ) ) /*2/3 rem*/
+        1fr}
+
+    .fila--mix-3-6-3 { 
+        grid-template-columns:
+        calc( 24.6% - ( var(--filaColGap) * .5 ) ) /*1/2 rem*/
+        1fr 
+        calc( 24.6% - ( var(--filaColGap) * .5 ) ) /*2/3 rem*/
+    }
+    
+    .fila--mix-4-2-2-2-2 { 
+        grid-template-columns:
+        calc( 33.3% - ( var(--filaColGap) * .65 ) ) 
+        calc( 16.25% - ( var(--filaColGap) * .65 ) ) 
+        calc( 16.25% - ( var(--filaColGap) * .65 ) ) 
+        calc( 16.25% - ( var(--filaColGap) * .65 ) ) 
+        1fr}
+    .fila--mix-4-8 { 
+        grid-template-columns:
+        calc( 33.3% - ( var(--filaColGap) * .65 ) ) 
+        1fr}        
+    .fila--mix-5-5-2 { 
+        grid-template-columns:
+        calc( 41.65% - ( var(--filaColGap) * .5 ) ) 
+        calc( 41.65% - ( var(--filaColGap) * .66 ) ) 
+        1fr}
+    .fila--mix-1fr-1fr-3 { 
+        grid-template-columns:
+        1fr
+        1fr
+        calc( 24.6% - ( var(--filaColGap) * .5 ) ) /*1/2 rem*/ 
+        }
+    .fila--mix-6-4-2 { 
+        grid-template-columns:
+        calc( 49.98% - ( var(--filaColGap) * .5 ) ) /*1/2 rem*/
+        calc( 33.32% - ( var(--filaColGap) * .66 ) ) /*2/3 rem*/
+        1fr}
+    .fila--mix-8-4 { 
+        grid-template-columns:
+        calc( 66.64% - ( var(--filaColGap) * .25 ) ) /*1/4 rem*/
+        1fr}   
+    .fila--mix-7-5 { 
+        grid-template-columns:
+        calc(58.33% - (var(--filaColGap) * .3125)) /* 5/16 */
+        1fr;}
+  
+    .fila--mix-5-7 { 
+        grid-template-columns:
+        calc( 41.65% - ( var(--filaColGap) * .5 ) ) /*1/4 rem*/
+        1fr}
+
+    .fila--mix-9-3 { 
+        grid-template-columns:
+        calc(75% - (var(--filaColGap) * .5))
+        1fr;
+    }
+}
+
+@media (max-width:767.9px) {
+    .fila { flex-direction:column;}
+}
+
+@media (max-width:1300px) {
+    .fila--happy {grid-template-columns:repeat(1,1fr)}
+}
+
+
+@media (min-width:768px) {
+    :root{
+        --col:8.33%;
+    }
+    .cols--1 { width: calc( 1 * var(--col) );}
+    .cols--2 { width: calc( 2 * var(--col) );}
+    .cols--3 { width: calc( 3 * var(--col) );}
+    .cols--4 { width: calc( 4 * var(--col) );}
+    .cols--5 { width: calc( 5 * var(--col) );}
+    .cols--6 { width: calc( 6 * var(--col) );}
+    .cols--7 { width: calc( 7 * var(--col) );}
+    .cols--8 { width: calc( 8 * var(--col) );}
+    .cols--9 { width: calc( 9 * var(--col) );}
+    .cols--10 { width: calc( 10 * var(--col) );}
+    .cols--11 { width: calc( 11 * var(--col) );}
+}

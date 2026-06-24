@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Registro Nacional Agropecuario</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="DESCRIPCIÓN">
+    <meta name="keywords" content="PALABRAS CLAVE">
+    <meta property="og:title" content="NOMBRE DEL SITIO">
+    <meta property="og:description" content="DESCRIPCIÓN">
+
+    <!-- LA RUTA DE LA IMAGEN OG:IMG DEBE SER ABSOLUTA  -->
+    <meta property="og:image" content="assets/img/og-img.png">
+    <link rel="shortcut icon" href="https://www.gob.mx/resources/img/favicon.ico">
+
+    <!-- Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/estilos.css">
+    <link href="https://framework-gb.cdn.gob.mx/gm/accesibilidad/css/gobmx-accesibilidad.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="wrapper--aside wrapper--ancho">
+
+        <!-- HEADER -->
+        <header class="header">
+            <!--Lleva al contenido principal cuando se navega con tabulador-->
+            <a class="irContent" href="#mainContent">Ir al contenido principal</a>
+
+            <section class="mexico">
+                <div class="mexico__contenedor">
+                    <div class="mexico__escudo">
+                        <a href="https://www.gob.mx/" class="mexico__aescudo">
+                            <img src="assets/img/gobierno-mexico.svg" class="mexico__img"
+                                alt="Ir a la página de inicio del Gobierno de México">
+                        </a>
+                    </div>
+                    <div class="mexico__menu">
+                        <details class="mexico__details" open>
+                            <summary class="mexico__summary">
+                                <span class="mexico__span">Menú</span>
+                            </summary>
+                            <div class="mexico__detailsCont">
+                                <a href="https://www.gob.mx/tramites" class="mexico__a">Trámites</a>
+                                <a href="https://www.gob.mx/gobierno" class="mexico__a">Gobierno</a>
+                                <a href="https://www.gob.mx/" class="mexico__a" target="_blank" rel="noopener"
+                                    title="Ir a la página de búsqueda del Gobierno de México"><img
+                                        src="assets/icons-base/header-lupa.svg" alt=""></a>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+            <section class="subheader">
+                <div class="subheader__contenedor">
+                    <details class="mexico__details navHeader__details">
+                        <summary class="mexico__summary">
+                            <span class="mexico__span">Menú</span>
+                        </summary>
+                        <nav class="navHeader">
+                            <ul class="navHeader__ul mexico__detailsCont">
+                                <li class="navHeader__li">
+                                    <a href="#" class="navHeader__a">Inicio</a>
+                                </li>
+                                <li class="navHeader__li">
+                                    <a href="#" class="navHeader__a" aria-current="page">Trámites y servicios</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </details>
+                    <div id="accesibilidadGob"></div>
+                    <!-- class=detailsClickOut cierra Details si se cliquea fuera-->
+                    <!-- temaVerde o temaRojo según sea el caso -->
+                    <details class="usrperfil__details detailsClickOut temaVerde">
+                        <summary class="usrperfil__summary">
+                            <span class="usrperfil__summaryCol1">
+                                <span class="usrperfil__iniciales">MA</span>
+                                <span class="usrperfil__nombre">María Concepción</span>
+                            </span>
+                            <svg class="usrperfil__summaryIcon details__flecha" focusable="false"
+                                preserveAspectRatio="xMidYMid meet" fill="currentColor" width="24" height="24"
+                                viewBox="0 0 32 32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16 22L6 12 7.4 10.6 16 19.2 24.6 10.6 26 12z"></path>
+                            </svg>
+
+                        </summary>
+                        <div class="usrperfil__cont">
+                            <ul class="usrperfil__ul">
+
+                                <!-- BLOQUE NORMAL-->
+                                <li class="usrperfil__li usrperfil__li--perfil">
+                                    <span class="usrperfil__iniciales">MA</span>
+                                    <div class="dflex--col">
+                                        <span class="usrperfil__nombre2">María Concepción</span>
+                                        <span class="usrperfil__rol">Perfil Ciudadano</span>
+                                    </div>
+                                </li>
+
+                                <li class="usrperfil__li">
+                                    <a href="#" class="usrperfil__opcion">
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32"
+                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M16,8a5,5,0,1,0,5,5A5,5,0,0,0,16,8Zm0,8a3,3,0,1,1,3-3A3.0034,3.0034,0,0,1,16,16Z">
+                                            </path>
+                                            <path
+                                                d="M16,2A14,14,0,1,0,30,16,14.0158,14.0158,0,0,0,16,2ZM10,26.3765V25a3.0033,3.0033,0,0,1,3-3h6a3.0033,3.0033,0,0,1,3,3v1.3765a11.8989,11.8989,0,0,1-12,0Zm13.9925-1.4507A5.0016,5.0016,0,0,0,19,20H13a5.0016,5.0016,0,0,0-4.9925,4.9258,12,12,0,1,1,15.985,0Z">
+                                            </path>
+                                        </svg>
+                                        <div class="usrperfil__opcionCol">
+                                            Mi perfil
+                                        </div>
+                                    </a>
+                                </li>
+
+                                <li class="usrperfil__li">
+                                    <a href="#" class="usrperfil__opcion">
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32"
+                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M6 21V20H4v1a7 7 0 007 7h3V26H11A5 5 0 016 21zM24 11v1h2V11a7 7 0 00-7-7H16V6h3A5 5 0 0124 11zM11 11H5a3 3 0 00-3 3v2H4V14a1 1 0 011-1h6a1 1 0 011 1v2h2V14A3 3 0 0011 11zM8 10A4 4 0 104 6 4 4 0 008 10zM8 4A2 2 0 116 6 2 2 0 018 4zM27 25H21a3 3 0 00-3 3v2h2V28a1 1 0 011-1h6a1 1 0 011 1v2h2V28A3 3 0 0027 25zM20 20a4 4 0 104-4A4 4 0 0020 20zm6 0a2 2 0 11-2-2A2 2 0 0126 20z">
+                                            </path>
+                                        </svg>
+                                        <div class="usrperfil__opcionCol">
+                                            Cambiar perfil
+                                        </div>
+                                    </a>
+                                </li>
+
+                                <li class="usrperfil__li">
+                                    <a href="#"
+                                        class="usrperfil__opcion usrperfil__opcion--between usrperfil__opcion--noborde">
+                                        <div class="usrperfil__opcionCol">
+                                            Ir a Llave MX
+                                        </div>
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32"
+                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M18 6L16.57 7.393 24.15 15 4 15 4 17 24.15 17 16.57 24.573 18 26 28 16 18 6z">
+                                            </path>
+                                        </svg>
+
+                                    </a>
+                                </li>
+
+                                <li class="usrperfil__li">
+                                    <a href="#" class="usrperfil__opcion usrperfil__opcion--noborde">
+                                        Cerrar sesión
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32"
+                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M6,30H18a2.0023,2.0023,0,0,0,2-2V25H18v3H6V4H18V7h2V4a2.0023,2.0023,0,0,0-2-2H6A2.0023,2.0023,0,0,0,4,4V28A2.0023,2.0023,0,0,0,6,30Z">
+                                            </path>
+                                            <path
+                                                d="M20.586 20.586L24.172 17 10 17 10 15 24.172 15 20.586 11.414 22 10 28 16 22 22 20.586 20.586z">
+                                            </path>
+                                        </svg>
+                                    </a>
+                                </li>
+
+
+
+                                <!-- BLOQUE CAMBIAR PERFIL-->
+                                <li class="usrperfil__li">
+                                    <a href="#"
+                                        class="usrperfil__opcion usrperfil__opcion--header usrperfil__opcion--noborde">
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" width="32"
+                                            height="32" viewBox="0 0 32 32" aria-hidden="true"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M14 26L15.41 24.59 7.83 17 28 17 28 15 7.83 15 15.41 7.41 14 6 4 16 14 26z">
+                                            </path>
+                                        </svg>
+                                        <div class="usrperfil__opcionCol">
+                                            Cambiar perfil
+                                        </div>
+                                    </a>
+                                </li>
+
+                                <li class="usrperfil__li">
+                                    <a href="#" class="usrperfil__opcion usrperfil__opcion--between">
+                                        <div class="usrperfil__opcionCol">
+                                            Ciudadano
+                                            <span class="usrperfil__opcionSm">María Concepción</span>
+                                        </div>
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32"
+                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M6 21V20H4v1a7 7 0 007 7h3V26H11A5 5 0 016 21zM24 11v1h2V11a7 7 0 00-7-7H16V6h3A5 5 0 0124 11zM11 11H5a3 3 0 00-3 3v2H4V14a1 1 0 011-1h6a1 1 0 011 1v2h2V14A3 3 0 0011 11zM8 10A4 4 0 104 6 4 4 0 008 10zM8 4A2 2 0 116 6 2 2 0 018 4zM27 25H21a3 3 0 00-3 3v2h2V28a1 1 0 011-1h6a1 1 0 011 1v2h2V28A3 3 0 0027 25zM20 20a4 4 0 104-4A4 4 0 0020 20zm6 0a2 2 0 11-2-2A2 2 0 0126 20z">
+                                            </path>
+                                        </svg>
+                                    </a>
+                                </li>
+
+                                <li class="usrperfil__li">
+                                    <a href="#" class="usrperfil__opcion usrperfil__opcion--between">
+                                        <div class="usrperfil__opcionCol">
+                                            Funcionario
+                                            <span class="usrperfil__opcionSm">María Concepción</span>
+                                        </div>
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32"
+                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M6 21V20H4v1a7 7 0 007 7h3V26H11A5 5 0 016 21zM24 11v1h2V11a7 7 0 00-7-7H16V6h3A5 5 0 0124 11zM11 11H5a3 3 0 00-3 3v2H4V14a1 1 0 011-1h6a1 1 0 011 1v2h2V14A3 3 0 0011 11zM8 10A4 4 0 104 6 4 4 0 008 10zM8 4A2 2 0 116 6 2 2 0 018 4zM27 25H21a3 3 0 00-3 3v2h2V28a1 1 0 011-1h6a1 1 0 011 1v2h2V28A3 3 0 0027 25zM20 20a4 4 0 104-4A4 4 0 0020 20zm6 0a2 2 0 11-2-2A2 2 0 0126 20z">
+                                            </path>
+                                        </svg>
+                                    </a>
+                                </li>
+
+                                <li class="usrperfil__li">
+                                    <a href="#"
+                                        class="usrperfil__opcion usrperfil__opcion--between usrperfil__opcion--noborde">
+                                        <div class="usrperfil__opcionCol">
+                                            Persona moral
+                                        </div>
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32"
+                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M18 6L16.57 7.393 24.15 15 4 15 4 17 24.15 17 16.57 24.573 18 26 28 16 18 6z">
+                                            </path>
+                                        </svg>
+                                    </a>
+                                </li>
+
+
+                                <!-- BLOQUE PERSONA MORAL -->
+                                <li class="usrperfil__li">
+                                    <a href="#"
+                                        class="usrperfil__opcion usrperfil__opcion--header usrperfil__opcion--noborde">
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" width="32"
+                                            height="32" viewBox="0 0 32 32" aria-hidden="true"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M14 26L15.41 24.59 7.83 17 28 17 28 15 7.83 15 15.41 7.41 14 6 4 16 14 26z">
+                                            </path>
+                                        </svg>
+                                        <div class="usrperfil__opcionCol">
+                                            Persona moral
+                                        </div>
+                                    </a>
+                                </li>
+
+
+                                <li class="usrperfil__li">
+                                    <div class="form__grupo usrperfil__buscar">
+                                        <label for="mi_busca-inset" class="oculto">Buscar persona moral</label>
+                                        <div class="form__inset">
+                                            <svg class="usrperfil__buscarIcon" focusable="false"
+                                                preserveAspectRatio="xMidYMid meet" fill="currentColor"
+                                                viewBox="0 0 32 32" aria-hidden="true"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M29,27.5859l-7.5521-7.5521a11.0177,11.0177,0,1,0-1.4141,1.4141L27.5859,29ZM4,13a9,9,0,1,1,9,9A9.01,9.01,0,0,1,4,13Z">
+                                                </path>
+                                            </svg>
+                                            <input type="search" name="" id="mi_busca-inset"
+                                                placeholder="Busca la persona moral" class="">
+
+                                        </div>
+                                    </div>
+                                </li>
+
+                                <li class="usrperfil__li">
+                                    <a href="#" class="usrperfil__opcion usrperfil__opcion--between">
+                                        <div class="usrperfil__opcionCol">
+                                            Persona moral
+                                            <span class="usrperfil__opcionSm">Patitos Feos SA. de CV</span>
+                                        </div>
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32"
+                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M6 21V20H4v1a7 7 0 007 7h3V26H11A5 5 0 016 21zM24 11v1h2V11a7 7 0 00-7-7H16V6h3A5 5 0 0124 11zM11 11H5a3 3 0 00-3 3v2H4V14a1 1 0 011-1h6a1 1 0 011 1v2h2V14A3 3 0 0011 11zM8 10A4 4 0 104 6 4 4 0 008 10zM8 4A2 2 0 116 6 2 2 0 018 4zM27 25H21a3 3 0 00-3 3v2h2V28a1 1 0 011-1h6a1 1 0 011 1v2h2V28A3 3 0 0027 25zM20 20a4 4 0 104-4A4 4 0 0020 20zm6 0a2 2 0 11-2-2A2 2 0 0126 20z">
+                                            </path>
+                                        </svg>
+                                    </a>
+                                </li>
+
+                                <li class="usrperfil__li">
+                                    <a href="#" class="usrperfil__opcion usrperfil__opcion--between">
+                                        <div class="usrperfil__opcionCol">
+                                            Persona moral
+                                            <span class="usrperfil__opcionSm">Patitos Feos SA. de CV</span>
+                                        </div>
+                                        <svg class="usrperfil__icono" focusable="false"
+                                            preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32"
+                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M6 21V20H4v1a7 7 0 007 7h3V26H11A5 5 0 016 21zM24 11v1h2V11a7 7 0 00-7-7H16V6h3A5 5 0 0124 11zM11 11H5a3 3 0 00-3 3v2H4V14a1 1 0 011-1h6a1 1 0 011 1v2h2V14A3 3 0 0011 11zM8 10A4 4 0 104 6 4 4 0 008 10zM8 4A2 2 0 116 6 2 2 0 018 4zM27 25H21a3 3 0 00-3 3v2h2V28a1 1 0 011-1h6a1 1 0 011 1v2h2V28A3 3 0 0027 25zM20 20a4 4 0 104-4A4 4 0 0020 20zm6 0a2 2 0 11-2-2A2 2 0 0126 20z">
+                                            </path>
+                                        </svg>
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+            </section>
+        </header>
+
+        <!-- ASIDE -->
+        <!-- menuMain -->
+        <nav class="menuMain" aria-label="Navegación principal" id="menuMain">
+            <button type="button" aria-controls="menuMain" aria-expanded="true" aria-haspopup="menu"
+                class="menuMain__gatillo" id="menuMain__gatillo">
+                <span class="oculto">Mostrar menú</span>
+                <svg class="menuMain__gatilloIco" focusable="false" aria-hidden="true"
+                    preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 16L20 6 21.4 7.4 12.8 16 21.4 24.6 20 26z"></path>
+                </svg>
+            </button>
+            <div class="menuMain__header">
+                <div class="menuMain__headerCont">Registro Nacional Agropecuario</div>
+                <div class="menuMain__txt ">Ventanilla de trámites</div>
+            </div>
+            <ul class="menuMain__lista">
+                <li class="menuMain__item">
+                    <a href="#" class="menuMain__link menuMain__linkSm" aria-current="page">
+                        <img src="assets/icons/document.svg" alt="" aria-hidden="true" class="menuMain__icono">
+                        <span class="menuMain__txt">Mis trámites</span>
+                    </a>
+                </li>
+                <li class="menuMain__item">
+                    <a href="#" class="menuMain__link menuMain__linkSm">
+                        <img src="assets/icons/document.svg" alt="" aria-hidden="true" class="menuMain__icono">
+                        <span class="menuMain__txt">Mi perfil</span>
+                    </a>
+                </li>
+                <li class="menuMain__item menuMain__item--mas">
+                    <button class="menuMain__link" id="menuMovil__gatillo" aria-expanded="false">
+                        <img src="assets/icons/overflow-menu--horizontal.svg" alt="" aria-hidden="true"
+                            class="menuMain__icono">
+                        <span class="menuMain__txt">Más</span>
+                    </button>
+                </li>
+
+            </ul>
+
+            <div class="menuMovil menuMovil--colapsado" id="menuMovil">
+                <button type="button" class="menuMovil__gatilloTop" id="menuMovil__gatilloTop">
+                    <span class="oculto">Cerrar</span>
+                    <img src="assets/icons/close.svg" alt="" aria-hidden="true" class="">
+                </button>
+                <hr class="hr">
+                <div class="menuMovil__tit">Mis trámites y servicios</div>
+                <ul class="menuMovil__list">
+                    <li class="menuMovil__item">
+                        <a href="#" class="menuMovil__link">
+                            <img src="assets/icons/document.svg" alt="" aria-hidden="true" class="ico--blanco--24">
+                            <span class="menuMain__txt">Ventanilla digital</span>
+                        </a>
+                    </li>
+                </ul>
+                <hr class="hr">
+                <div class="menuMovil__tit">Registro Nacional Agropecuario</div>
+                <ul class="menuMovil__list">
+                    <li class="menuMovil__item">
+                        <a href="#" class="menuMovil__link">
+                            <img src="assets/icons-base/home.svg" alt="" aria-hidden="true" class="ico--blanco--24">
+                            <span class="menuMain__txt">Inicio</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- MAIN -->
+        <main id="mainContent">
+            <form action="">
+                <!-- Bóton cancelar -->
+                <a href="#" class="boton__link mb--32 mt--16">
+                    <img src="./assets/icons-base/arrow-left.svg" alt="">
+                    Salir
+                </a>
+                <!-- Pasos para completar el trámite -->
+                <section class="progresoPasos">
+                    <div class="cajaAvance__info mb--8">
+                        <span class="cajaAvance__subtit b1sb">Folio: AGRICULTURA02009-DD-MM-AAAA-000000</span>
+                    </div>
+                    <div class="progresoPasos__header">
+                        <p class="progresoPasos__tit">Certificación de padrón de abastecedores ingenios azucareros,
+                            afiliaciones y renuncias de abastecedores de caña de azúcar</p>
+                    </div>
+                </section>
+                <!-- Datos del solicitante -->
+                <div class="cajaBasica--32 rowgap--24 mb--32">
+                    <h2 class="sh0m">Datos del trámite</h2>
+                    <ul class="fila--col3">
+                        <li>Folio<br>
+                            <span class="f--semibold">AGRICULTURA02009-DD-MM-AAAA-000000</span>
+                        </li>
+                        <li>Estatus<br>
+                            <span class="pildora--exito">Precedente</span>
+                            <!--Existen diferentes clases para controlar el color de la pildora: pildora--exito, pildora--error, 
+                            pildora--alerta, pildora--info, pildora--purple, pildora--neutro, pildora--orange, pildora--inactivo-->
+                        </li>
+                        <li>Fecha de solicitud<br>
+                            <span class="f--semibold">04/12/2025</span>
+                        </li>
+                    </ul>
+                    <div>
+                        <label id="label-identificacion-consulta" class="form__label mb--8">
+                            Certificado de afiliación
+                        </label>
+
+                        <div class="cargaArchivo cargaArchivo--consulta" aria-labelledby="label-identificacion-consulta">
+                            <div class="cargaArchivo__ico">
+                                <img src="assets/icons/document.svg" alt="" aria-hidden="true">
+                            </div>
+
+                            <div class="cargaDoble__Excol2">
+                                <span class="cargaDoble__Doc" id="nombre-doc-identificacion">Archivo auxiliar.pdf</span>
+                            </div>
+
+                            <div class="cargaDoble__Excol3">
+                                <button type="button" class="boton__link" aria-label="Ver identificación oficial vigente" aria-describedby="nombre-doc-identificacion">
+                                    <span class="hidden--sm" aria-hidden="true">Ver archivo</span>
+                                    <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M30.94,15.66A16.69,16.69,0,0,0,16,5,16.69,16.69,0,0,0,1.06,15.66a1,1,0,0,0,0,.68A16.69,16.69,0,0,0,16,27,16.69,16.69,0,0,0,30.94,16.34,1,1,0,0,0,30.94,15.66ZM16,25c-5.3,0-10.9-3.93-12.93-9C5.1,10.93,10.7,7,16,7s10.9,3.93,12.93,9C26.9,21.07,21.3,25,16,25Z">
+                                        </path>
+                                        <path d="M16,10a6,6,0,1,0,6,6A6,6,0,0,0,16,10Zm0,10a4,4,0,1,1,4-4A4,4,0,0,1,16,20Z">
+                                        </path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Datos del solicitante -->
+                <div class="cajaBasica--32 rowgap--24 mb--32">
+                    <h2 class="sh0m">Datos del solicitante</h2>
+                    <ul class="fila--col3">
+                        <li>Tipo de registro<br>
+                            <span class="f--semibold">Persona física</span>
+                        </li>
+                        <li>Rol de usuario<br>
+                            <span class="f--semibold">Abastecedor</span>
+                        </li>
+                        <li>&nbsp;
+                        </li>
+                        <li>Nombre (s)<br>
+                            <span class="f--semibold">Valeria</span>
+                        </li>
+                        <li>Primer apellido<br>
+                            <span class="f--semibold">Herrera</span>
+                        </li>
+                        <li>Segundo apellido<br>
+                            <span class="f--semibold">Marín</span>
+                        </li>
+                    </ul>
+                    <hr>
+                    <h2 class="sh0m">Datos para recibir notificaciones</h2>
+                    <ul class="fila--col3">
+                        <li>Correo electrónico<br>
+                            <span class="f--semibold">clausita777@gmail.com</span>
+                        </li>
+                        <li>Número de celular<br>
+                            <span class="f--semibold">55 1234 5678</span>
+                        </li>
+                        <li>Teléfono fijo<br>
+                            <span class="f--semibold">55 1234 5678</span>
+                        </li>
+                        <li>Código postal<br>
+                            <span class="f--semibold">00000</span>
+                        </li>
+                        <li>Estado<br>
+                            <span class="f--semibold">Oaxaca</span>
+                        </li>
+                        <li>Municipio o alcaldía<br>
+                            <span class="f--semibold">Tezoatlán de Segura y Luna</span>
+                        </li>
+                        <li>Colonia<br>
+                            <span class="f--semibold">Roma Norte</span>
+                        </li>
+                        <li>Calle<br>
+                            <span class="f--semibold">El oro</span>
+                        </li>
+                        <li>Número exterior<br>
+                            <span class="f--semibold">17</span>
+                        </li>
+                        <li>Número interior<br>
+                            <span class="f--semibold">N/A</span>
+                        </li>
+                        <li>Entre calles<br>
+                            <span class="f--semibold">N/A</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="cajaBasica--32 rowgap--24 mb--32">
+                    <h2 class="sh0m">Datos de afiliación</h2>
+                    <ul class="fila--col3">
+                        <li>Tipo de parcela<br>
+                            <span class="f--semibold">Mujeres</span>
+                        </li>
+                        <li>Estado<br>
+                            <span class="f--semibold">Oaxaca</span>
+                        </li>
+                        <li>Ingenios<br>
+                            <span class="f--semibold">La virgen</span>
+                        </li>
+                        <li>Organización<br>
+                            <span class="f--semibold">Cañeros de Guadalupe</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Documentación -->
+                <div class="cajaBasica--32 rowgap--24 mb--32">
+                    <h2 class="sh0m">Documentación</h2>
+                    <div>
+                        <label id="label-identificacion-consulta" class="form__label mb--16">
+                            Identificación oficial vigente
+                        </label>
+
+                        <div class="cargaArchivo cargaArchivo--consulta"
+                            aria-labelledby="label-identificacion-consulta">
+                            <div class="cargaArchivo__ico">
+                                <img src="assets/icons/document.svg" alt="" aria-hidden="true">
+                            </div>
+
+                            <div class="cargaDoble__Excol2">
+                                <span class="cargaDoble__Doc"
+                                    id="nombre-doc-identificacion">Nombre_del_archivo.pdf</span>
+                            </div>
+
+                            <div class="cargaDoble__Excol3">
+                                <button type="button" class="boton__link"
+                                    aria-label="Ver identificación oficial vigente"
+                                    aria-describedby="nombre-doc-identificacion">
+                                    <span class="hidden--sm" aria-hidden="true">Ver archivo</span>
+                                    <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
+                                        width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M30.94,15.66A16.69,16.69,0,0,0,16,5,16.69,16.69,0,0,0,1.06,15.66a1,1,0,0,0,0,.68A16.69,16.69,0,0,0,16,27,16.69,16.69,0,0,0,30.94,16.34,1,1,0,0,0,30.94,15.66ZM16,25c-5.3,0-10.9-3.93-12.93-9C5.1,10.93,10.7,7,16,7s10.9,3.93,12.93,9C26.9,21.07,21.3,25,16,25Z">
+                                        </path>
+                                        <path
+                                            d="M16,10a6,6,0,1,0,6,6A6,6,0,0,0,16,10Zm0,10a4,4,0,1,1,4-4A4,4,0,0,1,16,20Z">
+                                        </path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt--40">
+                        <label id="label-parcela-consulta" class="form__label mb--16">
+                            Documento de tipo de parcela
+                        </label>
+
+                        <div class="cargaArchivo cargaArchivo--consulta" aria-labelledby="label-parcela-consulta">
+                            <div class="cargaArchivo__ico">
+                                <img src="assets/icons/document.svg" alt="" aria-hidden="true">
+                            </div>
+
+                            <div class="cargaDoble__Excol2">
+                                <span class="cargaDoble__Doc" id="nombre-doc-parcela">Nombre_del_archivo.pdf</span>
+                            </div>
+
+                            <div class="cargaDoble__Excol3">
+                                <button type="button" class="boton__link" aria-label="Ver documento de tipo de parcela"
+                                    aria-describedby="nombre-doc-parcela">
+                                    <span class="hidden--sm" aria-hidden="true">Ver archivo</span>
+                                    <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
+                                        width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M30.94,15.66A16.69,16.69,0,0,0,16,5,16.69,16.69,0,0,0,1.06,15.66a1,1,0,0,0,0,.68A16.69,16.69,0,0,0,16,27,16.69,16.69,0,0,0,30.94,16.34,1,1,0,0,0,30.94,15.66ZM16,25c-5.3,0-10.9-3.93-12.93-9C5.1,10.93,10.7,7,16,7s10.9,3.93,12.93,9C26.9,21.07,21.3,25,16,25Z">
+                                        </path>
+                                        <path
+                                            d="M16,10a6,6,0,1,0,6,6A6,6,0,0,0,16,10Zm0,10a4,4,0,1,1,4-4A4,4,0,0,1,16,20Z">
+                                        </path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Botonera -->
+                <div class="botonera--end botonera--responsiva mt--32">
+                    <button type="submit" class="boton__primario" disabled="">
+                        Siguiente
+                        <img src="./assets/icons-base/arrow--right.svg" alt="">
+                    </button>
+                </div>
+            </form>
+        </main>
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer__contenedor">
+                <!-- ESCUDO DEL GOBIERNO DE MEXICO -->
+                <div class="footer__mexico">
+                    <img src="https://framework-gb.cdn.gob.mx/gobmx/img/logo_blanco.svg" alt="Gobierno de México"
+                        class="footer__escudo">
+                </div>
+                <div class="footer__colCentral">
+                    <!-- QUE ES GOB MX -->
+                    <div class="footer__gobmx">
+                        <details class="mexico__details" open>
+                            <summary class="footer__summary footer__summary--gobmx">
+                                <span class="footer__tit">¿Qué es gob.mx?</span>
+                            </summary>
+                            <p class="mexico__detailsp"> Es el portal único de trámites, información y participación
+                                ciudadana.
+                                <a href="https://www.gob.mx/que-es-gobmx" target="_blank" rel="noopener"
+                                    title="El enlace abre en ventana nueva"> <b>Leer más</b> </a>
+                            </p>
+                        </details>
+                    </div>
+
+                    <!-- ENLACES -->
+                    <div class="footer__enlaces">
+                        <details class="mexico__details" open>
+                            <summary class="footer__summary footer__summary--enlaces"> <span
+                                    class="footer__tit">Enlaces</span>
+                            </summary>
+                            <div class="footer__enlacesList">
+
+                                <div class="footer__enlacesCol1">
+                                    <a class="footer__enlacesLink" href="https://datos.gob.mx/" target="_blank"
+                                        rel="noopener" title="El enlace abre en ventana nueva">
+                                        Datos
+                                    </a>
+
+                                    <a class="footer__enlacesLink"
+                                        href="https://www.gob.mx/inafed/acciones-y-programas/portal-de-obligaciones-de-transparencia-pot"
+                                        target="_blank" rel="noopener" title="El enlace abre en ventana nueva">
+                                        Portal de Obligaciones de Transparencia
+                                    </a>
+
+                                    <a class="footer__enlacesLink"
+                                        href="https://www.plataformadetransparencia.org.mx/Inicio" target="_blank"
+                                        rel="noopener" title="El enlace abre en ventana nueva">
+                                        Plataforma Nacional de Transparencia
+                                    </a>
+
+                                    <a class="footer__enlacesLink" href="https://alertadores.buengobierno.gob.mx/"
+                                        target="_blank" rel="noopener" title="El enlace abre en ventana nueva">
+                                        Alerta
+                                    </a>
+
+                                </div>
+
+                                <div class="footer__enlacesCol2">
+                                    <a class="footer__enlacesLink" href="#" target="_blank" rel="noopener"
+                                        title="El enlace abre en ventana nueva">
+                                        Administraciones anteriores
+                                    </a>
+
+                                    <a class="footer__enlacesLink" href="https://www.gob.mx/accesibilidad"
+                                        target="_blank" rel="noopener" title="El enlace abre en ventana nueva">
+                                        Declaración de accesibilidad
+                                    </a>
+
+                                    <a class="footer__enlacesLink" href="http://www.ordenjuridico.gob.mx/"
+                                        target="_blank" rel="noopener" title="El enlace abre en ventana nueva">
+                                        Marco jurídico
+                                    </a>
+
+                                    <a class="footer__enlacesLink" href="#" target="_blank" rel="noopener"
+                                        title="El enlace abre en ventana nueva">
+                                        Política de seguridad
+                                    </a>
+
+                                    <a class="footer__enlacesLink" href="https://www.gob.mx/terminos" target="_blank"
+                                        rel="noopener" title="El enlace abre en ventana nueva">
+                                        Términos y condiciones
+                                    </a>
+
+                                    <a class="footer__enlacesLink" href="#" target="_blank" rel="noopener"
+                                        title="El enlace abre en ventana nueva">
+                                        Aviso de privacidad
+                                    </a>
+
+                                    <a class="footer__enlacesLink" href="#" target="_blank" rel="noopener"
+                                        title="El enlace abre en ventana nueva">
+                                        Aviso de privacidad simplificado
+                                    </a>
+
+                                    <a class="footer__enlacesLink" href="#" target="_blank" rel="noopener"
+                                        title="El enlace abre en ventana nueva">
+                                        Mapa de sitio
+                                    </a>
+                                </div>
+
+                            </div>
+                        </details>
+                    </div>
+
+
+
+                </div>
+
+                <!-- REDES -->
+                <div class="footer__redes">
+                    <p class="footer__denuncia">
+                        <a href="https://sidec.buengobierno.gob.mx/#!/" target="_blank" rel="noopener"
+                            title="El enlace abre en ventana nueva">
+                            Denuncia contra servidores públicos
+                        </a>
+                    </p>
+
+                    <div class="footer__siguenosCont">
+                        <p class="footer__siguenosTit">Síguenos en</p>
+                        <ul class="footer__redes__ul">
+                            <li> <a target="_blank" rel="noopener" title="El enlace abre en ventana nueva"
+                                    href="https://www.facebook.com/gobmexico" aria-label="Facebook de Presidencia"> <img
+                                        alt="Facebook" src="assets/icons-base/facebook.svg"> </a> </li>
+                            <li> <a target="_blank" rel="noopener" title="El enlace abre en ventana nueva"
+                                    href="https://twitter.com/GobiernoMX" aria-label="Twitter de Presidencia"> <img
+                                        alt="Twitter" src="assets/icons-base/twitter-x.svg"> </a> </li>
+                            <li> <a target="_blank" rel="noopener" title="El enlace abre en ventana nueva"
+                                    href="https://www.instagram.com/gobmexico/" aria-label="Instagram de Presidencia">
+                                    <img alt="instagram" src="assets/icons-base/instagram.svg"> </a> </li>
+                            <li> <a target="_blank" rel="noopener" title="El enlace abre en ventana nueva"
+                                    href="https://www.youtube.com/@gobiernodemexico"
+                                    aria-label="Youtube de Presidencia">
+                                    <img alt="youtube" src="assets/icons-base/youtube.svg"> </a> </li>
+                        </ul>
+                    </div>
+
+                    <div class="footer__079">
+                        <div class="footer__079col1">
+                            <img src="assets/icons-base/footer-flor.svg" alt="" class="footer__079img">
+                            <span class="footer__079num">079</span>
+                        </div>
+                        <div class="footer__079info">
+                            <span class="footer__079txt">Comunícate, <br> estamos para ayudarte</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="assets/js/header-footer-details.js"></script>
+    <script src="assets/js/details-deskOpen.js"></script>
+    <script src="assets/js/dialog.js"></script>
+    <script src="assets/js/aside-show-hide.js"></script>
+    <script src="assets/js/aside-movil-height.js"></script>
+    <script src="assets/js/details-cierra-onclickout.js"></script>
+    <script src="assets/js/accesibilidad-gobmx.js"></script>
+    <script src="https://framework-gb.cdn.gob.mx/gm/accesibilidad/js/gobmx-accesibilidad.min.js"></script>
+
+</body>
+
+</html>

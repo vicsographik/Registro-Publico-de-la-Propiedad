@@ -1,0 +1,99 @@
+/**/
+[class^="acordeon__gatillo"] { text-align:left; display:flex; column-gap:.5rem; }
+[class^="acordeon__gatillo"],
+.acordeon__contenido  { border:none; border-radius:.5rem; padding:1rem; background:#FFF; width:100%;  }
+[class^="acordeon__gatillo"]:after { content:"";  width:.7rem; height:.7rem; transition:all .2s; border:solid 2px var(--principal); transform:rotate(45deg); border-top:transparent; border-left:transparent; margin-top:.25rem; }
+.acordeon__grupo { display:flex; flex-direction:column; gap:1rem;}
+.acordeon__tit { font-size:1.25rem; font-weight:600; margin:0; width:100%; padding-right:1.5rem;}
+.acordeon__tit b { font-weight:700;}
+
+/*Expandido*/
+[class^="acordeon__gatillo"][aria-expanded="true"]:after { transform: rotate(-135deg);}
+[class^="acordeon__gatillo"][aria-expanded="true"] { border-radius:.5rem .5rem 0 0 ;}
+.acordeon__contenido { border-radius:0 0 .5rem .5rem; text-align: justify;}
+
+/*Con sombra*/
+.acordeon--sombra .acordeon__gatillo,
+.acordeon--sombra .acordeon__contenido  { box-shadow:0 4px 4px rgba(152, 152, 152, .25);} 
+
+/*contenido*/
+.acordeon__contenido li::marker { font-weight:bold;}
+.acordeon__contenido li ul,
+.acordeon__contenido li ol { margin-top:1rem; padding-left:1rem;}
+.acordeon__contenido li p { margin:0; }
+
+/*Solo Movil: En desk se ve expandido y pierde la funcionalidad*/
+@media (min-width: 768px) {
+  .acordeon__soloMovil .collapse { display: block;}
+  .acordeon__soloMovil .acordeon__gatillo { pointer-events: none;}
+  .acordeon__soloMovil .acordeon__contenido { box-shadow:none;}
+  .acordeon__soloMovil [class^="acordeon__gatillo"]:after { content:none;}
+}
+
+/* CONTENEDOR */
+.acordeon {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ITEM */
+.acordeon__item {
+  background: #f5f5f5;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+/* BOTÓN */
+.acordeon__btn {
+  width: 100%;
+  border: none;
+  background: #f1f1f1;
+  padding: 1.25rem 1.5rem;
+  text-align: left;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #1d3557;
+  cursor: pointer;
+  position: relative;
+}
+
+/* HOVER */
+.acordeon__btn:hover {
+  background: #e9ecef;
+}
+
+/* ICONO (tu SVG) */
+.acordeon__btn::after {
+  content: "";
+  position: absolute;
+  right: 1.5rem;
+  width: 1rem;
+  height: 1rem;
+  background-image: url("assets/icons-base/select-down.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  transition: transform 0.3s ease;
+}
+
+/* GIRO */
+.acordeon__btn[aria-expanded="true"]::after {
+  transform: rotate(180deg);
+}
+
+/* PANEL */
+.acordeon__panel {
+  height: 0;
+  overflow: hidden;
+  transition: height 0.3s ease;
+  background: #fff;
+}
+
+/* CONTENIDO */
+.acordeon__body {
+  padding: 1.5rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+

@@ -1,0 +1,247 @@
+/* =========
+   SOLO LECTOR
+========= */
+.accesibilidadLector{
+  position:absolute;
+  width:1px; height:1px;
+  padding:0; margin:-1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+  border:0;
+}
+
+
+/* =========
+   VARIABLES
+========= */
+:root{
+  --tt-bg: var(--azul100);
+  --tt-border: var(--azul500);
+  --tt-text: var(--azul500);
+  --tt-shadow: 0 .1rem .2rem rgba(0,0,0,.3);
+  --tt-gap: 8px;
+  --tt-arrow-border: 7px;
+  --tt-arrow-fill: 6px;
+  --tt-w-chico: 10rem;
+  --tt-w-mediano: 18rem;
+  --tt-w-grande: 25rem;
+  --tt-viewport-padding: 24px;
+}
+
+/* Bloque */
+.snd-tooltip{
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Elemento: botón disparador */
+.snd-tooltip__boton{
+  cursor: help;
+  background: none;
+  padding: 0;
+  line-height: 0;
+  border: 1px solid var(--azul500);
+  border-radius: 50px;
+  margin-bottom: 10px;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.snd-tooltip__imgBoton {width: 20px; height: 20px;}
+
+.snd-tooltip__boton:focus-visible{
+  outline: 2px solid var(--tt-border);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.snd-tooltip__burbuja{
+  position: absolute;
+  z-index: 2;
+  box-sizing: border-box;
+  background: var(--tt-bg);
+  color: var(--tt-text);
+  border: 1px solid var(--tt-border);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  border-radius: .55rem;
+  padding: .4rem .7rem;
+  width: max-content;
+  max-width: calc(100dvw - var(--tt-viewport-padding));
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: .875rem;
+  line-height: 1.35;
+  display: none;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .15s ease;
+}
+
+
+.snd-tooltip:is(:hover, :focus-within, .snd-tooltip--mostrar) .snd-tooltip__burbuja{
+  display: block;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce){
+  .snd-tooltip__burbuja{ transition: none; }
+}
+
+/* Flecha (borde + relleno) */
+.snd-tooltip__burbuja::before,
+.snd-tooltip__burbuja::after{
+  content:"";
+  position: absolute;
+  border: var(--tt-arrow-border) solid transparent;
+}
+.snd-tooltip__burbuja::after{
+  border-width: var(--tt-arrow-fill);
+}
+
+/* =========
+   POSICIONES (modificadores del elemento burbuja)
+========= */
+
+.snd-tooltip__burbuja--arriba-derecha{
+  bottom: calc(100% + var(--tt-gap));
+  left: 0;
+}
+.snd-tooltip__burbuja--arriba-derecha::before{
+  top: 100%;
+  left: 10px;
+  border-top-color: var(--tt-border);
+}
+.snd-tooltip__burbuja--arriba-derecha::after{
+  top: 100%;
+  left: 11px;
+  border-top-color: var(--tt-bg);
+  margin-top: 0px;
+}
+
+.snd-tooltip__burbuja--arriba-izquierda{
+  bottom: calc(100% + var(--tt-gap));
+  right: 0;
+  left: unset;
+}
+.snd-tooltip__burbuja--arriba-izquierda::before{
+  top: 100%;
+  right: 10px;
+  border-top-color: var(--tt-border);
+}
+.snd-tooltip__burbuja--arriba-izquierda::after{
+  top: 100%;
+  right: 11px;
+  border-top-color: var(--tt-bg);
+  margin-top: 0px;
+}
+
+.snd-tooltip__burbuja--abajo-derecha{
+  top: calc(100% + var(--tt-gap));
+  left: 0;
+}
+.snd-tooltip__burbuja--abajo-derecha::before{
+  bottom: 100%;
+  left: 10px;
+  border-bottom-color: var(--tt-border);
+}
+.snd-tooltip__burbuja--abajo-derecha::after{
+  bottom: 100%;
+  left: 11px;
+  border-bottom-color: var(--tt-bg);
+  margin-bottom: 0px;
+}
+
+.snd-tooltip__burbuja--abajo-izquierda{
+  top: calc(100% + var(--tt-gap));
+  right: 0;
+  left: unset;
+}
+.snd-tooltip__burbuja--abajo-izquierda::before{
+  bottom: 100%;
+  right: 10px;
+  border-bottom-color: var(--tt-border);
+}
+.snd-tooltip__burbuja--abajo-izquierda::after{
+  bottom: 100%;
+  right: 11px;
+  border-bottom-color: var(--tt-bg);
+  margin-bottom: 0px;
+}
+
+.snd-tooltip__burbuja--arriba-centro{
+  bottom: calc(100% + var(--tt-gap));
+  left: 50%;
+  right: unset;
+  transform: translateX(-50%);
+}
+.snd-tooltip__burbuja--arriba-centro::before{
+  top: 100%;
+  left: 50%;
+  margin-left: calc(var(--tt-arrow-border) * -1);
+  border-top-color: var(--tt-border);
+}
+.snd-tooltip__burbuja--arriba-centro::after{
+  top: 100%;
+  left: 50%;
+  margin-left: calc(var(--tt-arrow-fill) * -1);
+  border-top-color: var(--tt-bg);
+  margin-top: 0px;
+}
+
+.snd-tooltip__burbuja--abajo-centro{
+  top: calc(100% + var(--tt-gap));
+  left: 50%;
+  right: unset;
+  transform: translateX(-50%);
+}
+.snd-tooltip__burbuja--abajo-centro::before{
+  bottom: 100%;
+  left: 50%;
+  margin-left: calc(var(--tt-arrow-border) * -1);
+  border-bottom-color: var(--tt-border);
+}
+.snd-tooltip__burbuja--abajo-centro::after{
+  bottom: 100%;
+  left: 50%;
+  margin-left: calc(var(--tt-arrow-fill) * -1);
+  border-bottom-color: var(--tt-bg);
+  margin-bottom: 0px;
+}
+/* =========
+   TAMAÑOS
+========= */
+
+.snd-tooltip__burbuja--ajustar{
+  width: max-content;
+  max-width: min(320px, calc(100vw - var(--tt-viewport-padding)));
+}
+
+.snd-tooltip__burbuja--chico{
+  width: min(var(--tt-w-chico), calc(100vw - var(--tt-viewport-padding)));
+  max-width: calc(100vw - var(--tt-viewport-padding));
+}
+
+.snd-tooltip__burbuja--mediano{
+  width: min(var(--tt-w-mediano), calc(100vw - var(--tt-viewport-padding)));
+  max-width: calc(100vw - var(--tt-viewport-padding));
+}
+
+.snd-tooltip__burbuja--grande{
+  width: min(var(--tt-w-grande), calc(100vw - var(--tt-viewport-padding)));
+  max-width: calc(40vw - var(--tt-viewport-padding));
+}
+
+.snd-tooltip__burbuja--arriba-derecha,
+.snd-tooltip__burbuja--arriba-izquierda,
+.snd-tooltip__burbuja--abajo-derecha,
+.snd-tooltip__burbuja--abajo-izquierda{
+  transform: none;
+}
