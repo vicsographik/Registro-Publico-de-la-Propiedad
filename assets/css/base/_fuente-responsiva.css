@@ -1,0 +1,46 @@
+/*
+ * ─────────────────────────────────────────────────────────────
+ *  TIPOGRAFÍA FLUIDA — clamp()
+ *  Sobreescribe font-size y line-height de _config.css
+ *  Escala continua entre 375px (móvil) y 1280px (desktop)
+ *
+ *  Fórmula del valor fluido:
+ *  preferred = (tamaño-max - tamaño-min) / (1280 - 375) * 100vw
+ *
+ *  Los pesos (font-weight) no se tocan — viven en _config.css
+ * ─────────────────────────────────────────────────────────────
+ */
+
+/* ── H0 · desktop: 3.5rem → móvil: 2.25rem ───────────────── */
+.h0bl, .h0b, .h0sb, .h0m, .h0r {
+  font-size:   clamp(2.25rem, 1.559rem + 2.956vw, 3.5rem);
+  line-height: clamp(2.5rem,  1.809rem + 2.956vw, 3.75rem);
+}
+
+/* ── H1 · desktop: 2.5rem → móvil: 1.75rem ───────────────── */
+.h1bl, .h1b, .h1sb, .h1m, .h1r {
+  font-size:   clamp(1.75rem, 1.404rem + 1.478vw, 2.5rem);
+  line-height: clamp(2rem,    1.516rem + 2.066vw, 3.375rem);
+}
+
+/* ── H2 · desktop: 2rem → móvil: 1.375rem ────────────────── */
+.h2bl, .h2b, .h2sb, .h2m, .h2r {
+  font-size:   clamp(1.375rem, 1.100rem + 1.169vw, 2rem);
+  line-height: clamp(1.875rem, 1.519rem + 1.516vw, 2.75rem);
+}
+
+/* ── SH0 · desktop: 1.5rem → móvil: 1.125rem ─────────────── */
+.sh0bl, .sh0b, .sh0sb, .sh0m, .sh0r {
+  font-size:   clamp(1.125rem, 0.959rem + 0.706vw, 1.5rem);
+  line-height: clamp(1.5rem,   1.269rem + 0.984vw, 2.0625rem);
+}
+
+/* ── SH1 · desktop: 1.25rem → móvil: 1rem ────────────────── */
+.sh1bl, .sh1b, .sh1sb, .sh1m, .sh1r {
+  font-size:   clamp(1rem, 1rem + 0.471vw, 1.25rem);
+  line-height: clamp(1.5rem, 1.227rem + 0.632vw, 1.6875rem);
+}
+
+/* ── B1, SD, XSD ──────────────────────────────────────────── */
+/* El cuerpo de texto y detalles no escalan:
+   debajo de 1rem la legibilidad se compromete */

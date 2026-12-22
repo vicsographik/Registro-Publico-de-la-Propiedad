@@ -46,5 +46,19 @@ function cerrar(det, caja) {
     caja.addEventListener("transitionend", function fin() {
         det.open = false; // cerrar manualmente después de animar
         caja.removeEventListener("transitionend", fin);
+        actualizarTextoToggle(det);
     });
 }
+
+// Cambia el texto del summary .tramites__details--toggle según estado open
+function actualizarTextoToggle(det) {
+    const toggle = det.querySelector(".tramites__details--toggle");
+    if (!toggle) return;
+    const textNode = [...toggle.childNodes].find(n => n.nodeType === Node.TEXT_NODE);
+    if (textNode) textNode.textContent = det.open ? "Ocultar requisitos" : "Ver requisitos";
+}
+
+document.querySelectorAll("details:has(.tramites__details--toggle)").forEach(det => {
+    actualizarTextoToggle(det); // estado inicial
+    det.addEventListener("toggle", () => actualizarTextoToggle(det));
+});

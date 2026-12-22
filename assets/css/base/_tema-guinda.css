@@ -17,5 +17,5 @@
     --filtroPrimario:invert(11%) sepia(29%) saturate(5706%) hue-rotate(314deg) brightness(93%) contrast(97%);
 
     /*degradado*/
-    --degradadoColores: var(--pguinda900), var(--pguinda600);
+    --degradadoColores: var(--pguinda900), var(--pguinda500);
 }

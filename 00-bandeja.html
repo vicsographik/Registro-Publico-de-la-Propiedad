@@ -1,8 +1,9 @@
+c
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
-    <title>Registro Nacional Agropecuario</title>
+    <title>Registro Público de la Propiedad</title>
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -71,7 +72,7 @@
                                     <a href="#" class="navHeader__a">Inicio</a>
                                 </li>
                                 <li class="navHeader__li">
-                                    <a href="#" class="navHeader__a" aria-current="page">Trámites y servicios</a>
+                                    <a href="#" class="navHeader__a" aria-current="page">Catálogo de trámites</a>
                                 </li>
                             </ul>
                         </nav>
@@ -329,20 +330,13 @@
                 </svg>
             </button>
             <div class="menuMain__header">
-                <div class="menuMain__headerCont">Registro Nacional Agropecuario</div>
-                <div class="menuMain__txt ">Ventanilla de trámites</div>
+                <div class="menuMain__headerCont">Registro Público de la Propiedad</div>
             </div>
             <ul class="menuMain__lista">
                 <li class="menuMain__item">
                     <a href="#" class="menuMain__link menuMain__linkSm" aria-current="page">
                         <img src="assets/icons/document.svg" alt="" aria-hidden="true" class="menuMain__icono">
                         <span class="menuMain__txt">Mis trámites</span>
-                    </a>
-                </li>
-                <li class="menuMain__item">
-                    <a href="#" class="menuMain__link menuMain__linkSm">
-                        <img src="assets/icons/document.svg" alt="" aria-hidden="true" class="menuMain__icono">
-                        <span class="menuMain__txt">Mi perfil</span>
                     </a>
                 </li>
                 <li class="menuMain__item menuMain__item--mas">
@@ -382,224 +376,264 @@
                 </ul>
             </div>
         </nav>
-
         <!-- MAIN -->
-        <main id="mainContent">
-            <form action="">
-                <!-- Bóton cancelar -->
-                <a href="#" class="boton__link mb--32 mt--16">
-                    <img src="./assets/icons-base/arrow-left.svg" alt="">
-                    Salir
-                </a>
-                <!-- Pasos para completar el trámite -->
-                <section class="progresoPasos">
-                    <div class="cajaAvance__info mb--8">
-                        <span class="cajaAvance__subtit b1sb">Folio: AGRICULTURA02009-DD-MM-AAAA-000000</span>
-                    </div>
-                    <div class="progresoPasos__header">
-                        <p class="progresoPasos__tit">Certificación de padrón de abastecedores ingenios azucareros,
-                            afiliaciones y renuncias de abastecedores de caña de azúcar</p>
-                    </div>
-                    <div class="aviso aviso--info borde--no mb--24">
-                        <svg class="aviso__icon" focusable="false" preserveAspectRatio="xMidYMid meet"
-                            fill="currentColor" viewBox="0 0 32 32" aria-hidden="true"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M17 22L17 14 13 14 13 16 15 16 15 22 12 22 12 24 20 24 20 22 17 22zM16 8a1.5 1.5 0 101.5 1.5A1.5 1.5 0 0016 8z">
-                            </path>
-                            <path
-                                d="M16,30A14,14,0,1,1,30,16,14,14,0,0,1,16,30ZM16,4A12,12,0,1,0,28,16,12,12,0,0,0,16,4Z">
-                            </path>
-                        </svg>
-                        <div class="aviso__cont">
-                            Tu solicitud está en revisión. Recibirás una notificación por correo electrónico cuando este
-                            proceso concluya.
+        <main id="mainContent" class="rowgap--32">
+            <div class="cajaBasica--24">
+                <div class="dflex--between filtros-tit">
+                    <div class="head-title">
+                        <div class="head-title--txt">
+                            <h1>Mis trámites</h1>
+                            <p class="b1m">Realiza las acciones correspondientes respecto a cada trámite, como la
+                                revisión y seguimiento.</p>
                         </div>
                     </div>
-                </section>
-                <!-- Datos del solicitante -->
-                <div class="cajaBasica--32 rowgap--24 mb--32">
-                    <h2 class="sh0m">Datos del trámite</h2>
-                    <ul class="fila--col3">
-                        <li>Folio<br>
-                            <span class="f--semibold">AGRICULTURA02009-DD-MM-AAAA-000000</span>
-                        </li>
-                        <li>Estatus<br>
-                            <span class="pildora--alerta">En revisión</span>
-                            <!--Existen diferentes clases para controlar el color de la pildora: pildora--exito, pildora--error, 
-                            pildora--alerta, pildora--info, pildora--purple, pildora--neutro, pildora--orange, pildora--inactivo-->
-                        </li>
-                        <li>Fecha de solicitud<br>
-                            <span class="f--semibold">04/12/2025</span>
-                        </li>
-                    </ul>
-                </div>
-                <!-- Datos del solicitante -->
-                <div class="cajaBasica--32 rowgap--24 mb--32">
-                    <h2 class="sh0m">Datos del solicitante</h2>
-                    <ul class="fila--col3">
-                        <li>Tipo de registro<br>
-                            <span class="f--semibold">Persona física</span>
-                        </li>
-                        <li>Rol de usuario<br>
-                            <span class="f--semibold">Abastecedor</span>
-                        </li>
-                        <li>&nbsp;
-                        </li>
-                        <li>Nombre (s)<br>
-                            <span class="f--semibold">Valeria</span>
-                        </li>
-                        <li>Primer apellido<br>
-                            <span class="f--semibold">Herrera</span>
-                        </li>
-                        <li>Segundo apellido<br>
-                            <span class="f--semibold">Marín</span>
-                        </li>
-                    </ul>
-                    <hr>
-                    <h2 class="sh0m">Datos para recibir notificaciones</h2>
-                    <ul class="fila--col3">
-                        <li>Correo electrónico<br>
-                            <span class="f--semibold">clausita777@gmail.com</span>
-                        </li>
-                        <li>Número de celular<br>
-                            <span class="f--semibold">55 1234 5678</span>
-                        </li>
-                        <li>Teléfono fijo<br>
-                            <span class="f--semibold">55 1234 5678</span>
-                        </li>
-                        <li>Código postal<br>
-                            <span class="f--semibold">00000</span>
-                        </li>
-                        <li>Estado<br>
-                            <span class="f--semibold">Oaxaca</span>
-                        </li>
-                        <li>Municipio o alcaldía<br>
-                            <span class="f--semibold">Tezoatlán de Segura y Luna</span>
-                        </li>
-                        <li>Colonia<br>
-                            <span class="f--semibold">Roma Norte</span>
-                        </li>
-                        <li>Calle<br>
-                            <span class="f--semibold">El oro</span>
-                        </li>
-                        <li>Número exterior<br>
-                            <span class="f--semibold">17</span>
-                        </li>
-                        <li>Número interior<br>
-                            <span class="f--semibold">N/A</span>
-                        </li>
-                        <li>Entre calles<br>
-                            <span class="f--semibold">N/A</span>
-                        </li>
-                    </ul>
-                </div>
-                <div class="cajaBasica--32 rowgap--24 mb--32">
-                    <h2 class="sh0m">Datos de afiliación</h2>
-                    <ul class="fila--col3">
-                        <li>Tipo de parcela<br>
-                            <span class="f--semibold">Mujeres</span>
-                        </li>
-                        <li>Estado<br>
-                            <span class="f--semibold">Oaxaca</span>
-                        </li>
-                        <li>Ingenios<br>
-                            <span class="f--semibold">La virgen</span>
-                        </li>
-                        <li>Organización<br>
-                            <span class="f--semibold">Cañeros de Guadalupe</span>
-                        </li>
-                    </ul>
-                </div>
-                <!-- Documentación -->
-                <div class="cajaBasica--32 rowgap--24 mb--32">
-                    <h2 class="sh0m">Documentación</h2>
                     <div>
-                        <label id="label-identificacion-consulta" class="form__label mb--16">
-                            Identificación oficial vigente
-                        </label>
-
-                        <div class="cargaArchivo cargaArchivo--consulta"
-                            aria-labelledby="label-identificacion-consulta">
-                            <div class="cargaArchivo__ico">
-                                <img src="assets/icons/document.svg" alt="" aria-hidden="true">
-                            </div>
-
-                            <div class="cargaDoble__Excol2">
-                                <span class="cargaDoble__Doc"
-                                    id="nombre-doc-identificacion">Nombre_del_archivo.pdf</span>
-                            </div>
-
-                            <div class="cargaDoble__Excol3">
-                                <button type="button" class="boton__link"
-                                    aria-label="Ver identificación oficial vigente"
-                                    aria-describedby="nombre-doc-identificacion">
-                                    <span class="hidden--sm" aria-hidden="true">Ver archivo</span>
-                                    <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
-                                        width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
-                                        xmlns="http://www.w3.org/2000/svg">
-                                        <path
-                                            d="M30.94,15.66A16.69,16.69,0,0,0,16,5,16.69,16.69,0,0,0,1.06,15.66a1,1,0,0,0,0,.68A16.69,16.69,0,0,0,16,27,16.69,16.69,0,0,0,30.94,16.34,1,1,0,0,0,30.94,15.66ZM16,25c-5.3,0-10.9-3.93-12.93-9C5.1,10.93,10.7,7,16,7s10.9,3.93,12.93,9C26.9,21.07,21.3,25,16,25Z">
-                                        </path>
-                                        <path
-                                            d="M16,10a6,6,0,1,0,6,6A6,6,0,0,0,16,10Zm0,10a4,4,0,1,1,4-4A4,4,0,0,1,16,20Z">
-                                        </path>
-                                    </svg>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="mt--40">
-                        <label id="label-parcela-consulta" class="form__label mb--16">
-                            Documento de tipo de parcela
-                        </label>
-
-                        <div class="cargaArchivo cargaArchivo--consulta" aria-labelledby="label-parcela-consulta">
-                            <div class="cargaArchivo__ico">
-                                <img src="assets/icons/document.svg" alt="" aria-hidden="true">
-                            </div>
-
-                            <div class="cargaDoble__Excol2">
-                                <span class="cargaDoble__Doc" id="nombre-doc-parcela">Nombre_del_archivo.pdf</span>
-                            </div>
-
-                            <div class="cargaDoble__Excol3">
-                                <button type="button" class="boton__link" aria-label="Ver documento de tipo de parcela"
-                                    aria-describedby="nombre-doc-parcela">
-                                    <span class="hidden--sm" aria-hidden="true">Ver archivo</span>
-                                    <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
-                                        width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
-                                        xmlns="http://www.w3.org/2000/svg">
-                                        <path
-                                            d="M30.94,15.66A16.69,16.69,0,0,0,16,5,16.69,16.69,0,0,0,1.06,15.66a1,1,0,0,0,0,.68A16.69,16.69,0,0,0,16,27,16.69,16.69,0,0,0,30.94,16.34,1,1,0,0,0,30.94,15.66ZM16,25c-5.3,0-10.9-3.93-12.93-9C5.1,10.93,10.7,7,16,7s10.9,3.93,12.93,9C26.9,21.07,21.3,25,16,25Z">
-                                        </path>
-                                        <path
-                                            d="M16,10a6,6,0,1,0,6,6A6,6,0,0,0,16,10Zm0,10a4,4,0,1,1,4-4A4,4,0,0,1,16,20Z">
-                                        </path>
-                                    </svg>
-                                </button>
-                            </div>
-                        </div>
+                        <button type="submit" class="boton__primario boton--sm100 px--64">
+                            Nuevo trámite
+                        </button>
                     </div>
                 </div>
-                <!-- Botonera -->
-                <div class="botonera--end botonera--responsiva mt--32">
-                    <button type="submit" class="boton__primario" disabled="">
-                        Siguiente
-                        <img src="./assets/icons-base/arrow--right.svg" alt="">
+                <hr>
+                <div class="filtros">
+                    <button class="boton__primario--borde boton--100sm close-filtros-btn ">
+                        Cerrar
+                        <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor" width="32"
+                            height="32" viewBox="0 0 32 32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M17.4141 16L24 9.4141 22.5859 8 16 14.5859 9.4143 8 8 9.4141 14.5859 16 8 22.5859 9.4143 24 16 17.4141 22.5859 24 24 22.5859 17.4141 16z">
+                            </path>
+                            <title>Close</title>
+                        </svg>
+                    </button>
+                    <div class="bandeja--params">
+                        <div class="search">
+                            <div class="search--field">
+                                <label>Busca por folio</label>
+                                <div class="form-item-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <circle cx="11" cy="11" r="8"></circle>
+                                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                    </svg>
+
+                                    <input type="text" class="form-item buscar" placeholder="Ingresa un folio">
+                                    <button type="button" class="clear-button">
+                                        <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
+                                            width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M16,2C8.2,2,2,8.2,2,16s6.2,14,14,14s14-6.2,14-14S23.8,2,16,2z M16,28C9.4,28,4,22.6,4,16S9.4,4,16,4s12,5.4,12,12 S22.6,28,16,28z">
+                                            </path>
+                                            <path
+                                                d="M21.4 23L16 17.6 10.6 23 9 21.4 14.4 16 9 10.6 10.6 9 16 14.4 21.4 9 23 10.6 17.6 16 23 21.4z">
+                                            </path>
+                                            <title>Misuse outline</title>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <!--El botón debe llevar 'disabled' y se quita cuando el usuario introduzca texto dentro del campo de búsqueda-->
+                            <button class="boton__secundario">Buscar</button>
+                        </div>
+                        <ul class="filtro-menu" aria-label="Filtros">
+
+                            <li class="filtro-menu-li filtro-menu--concept-container" data-original-text="Tramite">
+                                <div class="filtro-item-contenedor">
+                                    <div class="filtro-menu--concept" tabindex="0" role="button" aria-expanded="false">
+                                        Trámite</div>
+                                    <div class="submenu boxSelector rowgap--16 d-none">
+                                        <div class="form__grupo">
+                                            <label class="form__label form__label--normal">
+                                                <input class="form__checkbox" type="checkbox"> Opción 1
+                                            </label>
+                                        </div>
+                                        <div class="form__grupo">
+                                            <label class="form__label form__label--normal">
+                                                <input class="form__checkbox" type="checkbox"> Opción 2
+                                            </label>
+                                        </div>
+                                        <hr>
+                                        <div class="calendar-actions">
+                                            <button class="boton__fantasma boton__vertical reset"
+                                                tabindex="0">Restablecer</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="filtro-menu-li filtro-menu--concept-container" data-original-text="Entidad">
+                                <div class="filtro-item-contenedor">
+                                    <div class="filtro-menu--concept" tabindex="0" role="button" aria-expanded="false">
+                                        Entidad</div>
+                                    <div class="submenu boxSelector rowgap--16 d-none">
+                                        <div class="form__grupo">
+                                            <label class="form__label form__label--normal">
+                                                <input class="form__checkbox" type="checkbox"> Opción 1
+                                            </label>
+                                        </div>
+                                        <div class="form__grupo">
+                                            <label class="form__label form__label--normal">
+                                                <input class="form__checkbox" type="checkbox"> Opción 2
+                                            </label>
+                                        </div>
+                                        <hr>
+                                        <div class="calendar-actions">
+                                            <button class="boton__fantasma boton__vertical reset"
+                                                tabindex="0">Restablecer</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="filtro-menu-li" data-original-text="Fecha de captura">
+                                <div class="customdate date-start" data-original-text="Fecha de captura">
+                                    <div class="dateSelected filtro-menu--concept" tabindex="0" role="button"
+                                        aria-expanded="false">Fecha de captura</div>
+                                    <div class="boxSelector d-none">
+                                        <div class="infoNavegacion">
+                                            <div class="iconBox">
+                                                <svg focusable="false" preserveAspectRatio="xMidYMid meet"
+                                                    fill="currentColor" width="24" height="24" viewBox="0 0 32 32"
+                                                    aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M20 24L10 16 20 8z"></path>
+                                                </svg>
+                                            </div>
+                                            <div class="mes-anio-container">
+                                                <span class="month-one">
+                                                    <span class="mes-display-1"></span>
+                                                    <span class="anio-display-1"></span>
+                                                </span>
+                                            </div>
+                                            <div class="iconBox">
+                                                <svg focusable="false" preserveAspectRatio="xMidYMid meet"
+                                                    fill="currentColor" width="24" height="24" viewBox="0 0 32 32"
+                                                    aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M12 8L22 16 12 24z"></path>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                        <div class="month-one">
+                                            <div class="grid-dias-header">
+                                                <div>Lu</div>
+                                                <div>Ma</div>
+                                                <div>Mi</div>
+                                                <div>Ju</div>
+                                                <div>Vi</div>
+                                                <div>Sá</div>
+                                                <div>Do</div>
+                                            </div>
+                                            <div class="grid-dias-1 grid-dias"></div>
+                                        </div>
+                                        <hr>
+                                        <div class="calendar-actions">
+                                            <button class="reset boton__fantasma boton__vertical"
+                                                id="btn-limpiar-calendario">Restablecer</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="filtro-menu-li filtro-menu--concept-container" data-original-text="Estatus">
+                                <div class="filtro-item-contenedor">
+                                    <div class="filtro-menu--concept" tabindex="0" role="button" aria-expanded="false">
+                                        Estatus</div>
+                                    <div class="submenu boxSelector rowgap--16 d-none">
+                                        <div class="form__grupo">
+                                            <label class="form__label form__label--normal">
+                                                <input class="form__checkbox" type="checkbox"> Aprobado
+                                            </label>
+                                        </div>
+                                        <div class="form__grupo">
+                                            <label class="form__label form__label--normal">
+                                                <input class="form__checkbox" type="checkbox"> En revisión
+                                            </label>
+                                        </div>
+                                        <div class="form__grupo">
+                                            <label class="form__label form__label--normal">
+                                                <input class="form__checkbox" type="checkbox"> Rechazado
+                                            </label>
+                                        </div>
+                                        <hr>
+                                        <div class="calendar-actions">
+                                            <button class="boton__fantasma boton__vertical reset"
+                                                tabindex="0">Restablecer</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="fila r-btns">
+                    <button id="toggleFiltrosBtn" class="boton__secundario boton--100sm">
+                        Filtros
                     </button>
                 </div>
-            </form>
+            </div>
+
+            <!--Sesión-vacio-->
+            <div class="caja__main">
+                <div class="tabla__section">
+                    <div class="tablaResponsiva--horizontal">
+                        <table class="tabla01">
+                            <caption class="oculto">
+                                Bandeja de trámites
+                            </caption>
+                            <thead class="tabla01__thead">
+                                <tr class="tabla01__theadTr">
+
+                                    <th scope="col" class="tabla01__theadTh tablaResponsiva__colFija">
+                                        <div>Folio</div>
+                                    </th>
+
+                                    <th scope="col" class="tabla01__theadTh">
+                                        <div>Trámite</div>
+                                    </th>
+
+                                    <th scope="col" class="tabla01__theadTh">
+                                        <div>Entidad</div>
+                                    </th>
+
+                                    <th scope="col" class="tabla01__theadTh">
+                                        <div>Fecha de registro</div>
+                                    </th>
+
+                                    <th scope="col" class="tabla01__theadTh">
+                                        <div>Estatus</div>
+                                    </th>
+
+                                    <th scope="col" class="tabla01__theadTh th--center">
+                                        <div>Acciones</div>
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+
+                                <tr class="tabla01__tbodyTr">
+                                    <td class="tabla01__tbodyTd td--center" colspan="6" aria-live="polite">
+                                        <p class="color--neutro900 p--64">
+                                            <strong>Aún no tienes solicitudes registradas.</strong><br>
+                                            Cuando inicies un trámite, aparecerá aquí para que puedas darle seguimiento
+                                            paso a paso.
+                                        </p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
         </main>
         <!-- FOOTER -->
         <footer class="footer">
             <div class="footer__contenedor">
+
                 <!-- ESCUDO DEL GOBIERNO DE MEXICO -->
                 <div class="footer__mexico">
                     <img src="https://framework-gb.cdn.gob.mx/gobmx/img/logo_blanco.svg" alt="Gobierno de México"
                         class="footer__escudo">
                 </div>
+
                 <div class="footer__colCentral">
+
                     <!-- QUE ES GOB MX -->
                     <div class="footer__gobmx">
                         <details class="mexico__details" open>
@@ -740,14 +774,14 @@
 
     </div>
 
-    <script src="assets/js/header-footer-details.js"></script>
-    <script src="assets/js/details-deskOpen.js"></script>
-    <script src="assets/js/dialog.js"></script>
-    <script src="assets/js/aside-show-hide.js"></script>
-    <script src="assets/js/aside-movil-height.js"></script>
-    <script src="assets/js/details-cierra-onclickout.js"></script>
-    <script src="assets/js/accesibilidad-gobmx.js"></script>
-    <script src="https://framework-gb.cdn.gob.mx/gm/accesibilidad/js/gobmx-accesibilidad.min.js"></script>
+    <script src="./assets/js/header-footer-details.js"></script>
+    <script src="./assets/js/details-deskOpen.js"></script>
+    <script src="./assets/js/details.js"></script>
+    <script src="./assets/js/dialog.js"></script>
+    <script src="./assets/js/aside-show-hide.js"></script>
+    <script src="./assets/js/aside-movil-height.js"></script>
+    <script src="./assets/js/details-cierra-onclickout.js"></script>
+    <script src="./assets/js/bandeja.js"></script>
 
 </body>
 

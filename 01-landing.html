@@ -2,7 +2,7 @@
 <html lang="es">
 
 <head>
-    <title>Registro Nacional Agropecuario</title>
+    <title>Registro Público de la Propiedad</title>
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -23,12 +23,12 @@
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/estilos.css">
     <link href="https://framework-gb.cdn.gob.mx/gm/accesibilidad/css/gobmx-accesibilidad.min.css" rel="stylesheet">
- 
+
 </head>
 
 <body>
 
-    <div class="wrapper">
+    <div class="wrapper landing">
         <!-- HEADER -->
         <header class="header">
             <!--Lleva al contenido principal cuando se navega con tabulador-->
@@ -62,8 +62,9 @@
                 <div class="subheader__contenedor">
 
                     <div id="accesibilidadGob"></div>
-                    <a href="#" class="subheader--a">Iniciar sesión <img src="./assets/icons-base/llaveMX.svg" alt=""></a> 
-                    
+                    <a href="#" class="subheader--a">Iniciar sesión <img src="./assets/icons-base/llaveMX.svg"
+                            alt=""></a>
+
                 </div>
             </section>
         </header>
@@ -74,297 +75,72 @@
                 <div class="home-header--background"></div>
                 <div class="home-header caja__maxw">
                     <div class="home-header-cont">
-                        <h1 class="h1b pb--16"> <img src="./assets/img/Logo-Agricultura.svg"
-                                alt="Secretaría de Agricultura y Desarrollo Rural"></h1>
-                        <p class="h1m">Ventanilla única <br>
-                            del Registro Nacional Agropecuario
-                        </p>
+                        <h1 class="h1m">Registro Público de la Propiedad</h1>
+                        <p class="sh1m">Plataforma para trámites notariales y consultas
+                            de inmuebles</p>
                     </div>
                     <div class="header-img">
-                        <img src="assets/img/campesino.jpg" alt="imagen de Visa mexicana" aria-hidden="true">
+                        <img src="assets/img/vin-llavero.png" alt="imagen de un Llavero" aria-hidden="true">
                     </div>
                 </div>
             </section>
             <div class="caja__maxw">
-                <form class="search-container mt--32">
-                    <label for="search-main" class="sh0sb">Buscador de trámites</label>
+                <section class="scc-que-es p--40">
+                    <div class="fila--col2">
+                        <div>
+                            <h2 class="h1sb">¿Qué es el Registro Público
+                                de la Propiedad (RPP)?</h2>
+                            <p class="sh1m">Es la institución que hace pública la información legal sobre quién es dueño
+                                de un
+                                inmueble, como una casa, terreno o departamento.</p>
+                            <p class="sh1m">También hace públicos actos relacionados con bienes muebles, restricciones,
+                                deudas y con
+                                la creación o modificación de asociaciones y sociedades civiles.</p>
+                        </div>
+                        <div class="cajaBasica--32 scc-tramites">
+                            <div>
+                                <img class="ico-tramites icono--pguinda600" src="./assets/icons-base/home.svg" alt="">
+                                <h2 class="sh0sb">Trámites disponibles</h2>
+                                <p class="b1m">Inicia un trámite de registro de propiedad, testamento o solicita una
+                                    constancia.</p>
+                            </div>
+                            <div>
+                                <img class="ico-ir" src="assets/icons-base/chevron--right.svg" alt="Ir a contenido">
+                            </div>
 
-                    <div class="form__inset main-search">
-                        <input type="search" id="search-main"
-                            placeholder="Buscar trámite por nombre: aviso previo de constitución de una organización..."
-                            class="sh0r js-input" autocomplete="off" aria-expanded="false" aria-haspopup="listbox">
-
-                        <button class="search-button" type="submit">
-                            <span class="oculto">Buscar</span>
-                            <img src="./assets/icons-base/search.svg" alt="" aria-hidden="true" class="icono--blanco">
-                        </button>
+                        </div>
                     </div>
-
-                    <ul id="search-suggestions" class="suggestions-list js-list is-hidden" role="listbox">
-                        <li role="option">Senderismo en la montaña</li>
-                        <li role="option">Rutas gastronómicas</li>
-                        <li role="option">Tours en bicicleta</li>
-                        <li role="option">Avistamiento de aves</li>
-                    </ul>
-                </form>
-                <section class="tramites rowgap--16">
-                    <details class="cajaBasica--16">
-                        <summary class="h2b">Organismos ganaderos<span class="details__flecha"></span>
-                        </summary>
-                        <div class="details__caja">
-                            <ol>
-                                <li><span>Aviso previo de constitución de una organización ganadera</span><a href="#"
-                                        class="boton__primario">Ir al trámite</a></li>
-                                <li><span>Inscripción de constitución de organizaciones ganaderas, generales,
-                                        especializadas y uniones</span><a href="#" class="boton__primario">Ir al
-                                        trámite</a></li>
-                                <li><span>Solicitud de registro de modificaciones a las inscripciones en el Registro
-                                        Nacional de Organismos Ganaderos</span><a href="#" class="boton__primario">Ir al
-                                        trámite</a></li>
-                            </ol>
-                        </div>
-                    </details>
-                    <details class="cajaBasica--16">
-                        <summary class="h2b">Organismos agrícolas<span class="details__flecha"></span>
-                        </summary>
-                        <div class="details__caja">
-                            <ol>
-                                <li><span>Autorización de organización y funcionamiento de un organismo
-                                        agrícola</span><a href="#" class="boton__primario">Ir al trámite</a></li>
-                                <li><span>Solicitud de registro de modificaciones a las inscripciones en el registro de
-                                        organismos agrícolas</span><a href="#" class="boton__primario">Ir al trámite</a>
-                                </li>
-                            </ol>
-                        </div>
-                    </details>
-                    <details class="cajaBasica--16">
-                        <summary class="h2b">Organismos cañeros<span class="details__flecha"></span>
-                        </summary>
-                        <div class="details__caja">
-                            <ol>
-                                <li><span>Registro de una sociedad y/o asociación como organización local de
-                                        abastecedores de caña de azúcar</span><a href="#" class="boton__primario">Ir al
-                                        trámite</a></li>
-                                <li><span>Certificación de padrón de abastecedores ingenios azucareros, afiliaciones y
-                                        renuncias de abastecedores de caña de azúcar </span><a href="#"
-                                        class="boton__primario">Ir al trámite</a></li>
-                            </ol>
-                        </div>
-                    </details>
-                    <details class="cajaBasica--16">
-                        <summary class="h2b">Registro Nacional Agropecuario<span class="details__flecha"></span>
-                        </summary>
-                        <div class="details__caja">
-                            <ol>
-                                <li><span>Expedición de copias certificadas de documentos que obran en la custodia del
-                                        Registro Nacional Agropecuario</span><a href="#" class="boton__primario">Ir al
-                                        trámite</a></li>
-                            </ol>
-                        </div>
-                    </details>
-                    <details class="cajaBasica--16">
-                        <summary class="h2b">Organismos apícolas<span class="details__flecha"></span>
-                        </summary>
-                        <div class="details__caja">
-                            <ol>
-                                <li><span>Certificación de criaderos de abejas reinas</span><a href="#"
-                                        class="boton__primario">Ir al trámite</a></li>
-                                <li><span>Solicitud de constancias de control de la varroasis</span><a href="#"
-                                        class="boton__primario">Ir al trámite</a></li>
-                            </ol>
-                        </div>
-                    </details>
                 </section>
-                <section class="Llave-hold mt--64">
+                <section class="scc-objetivos p--40">
+                    <div class="fila--col1">
+                        <div>
+                            <h2 class="sh0m color--pguinda500">Objetivos del Registro Público de la Propiedad</h2>
+                            <ul class="scc-objetivos--ul fila--col2">
+                                <li>Asegurar que la información presentada cumpla con los requisitos necesarios para su
+                                    registro.</li>
+                                <li>Estandarizar la operación registral para normas y registros a nivel nacional.</li>
+                                <li>Minimizar el riesgo de las operaciones registrales con inmuebles.</li>
+                                <li>Establecer tarifas razonables para los servicios registrales.</li>
+                                <li>Ofrecer servicios registrales oportunos y de calidad.</li>
+                                <li>Garantizar la seguridad jurídica.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                <section class="Llave-hold mt--64 mb--32">
+                    <div class="sh0m dflex--center mb--32 color--neutro100 Llave-hold--text">Tu acceso único para trámites federales y programas sociales</div>
                     <div class="cajaBasica--32 Llave-hold--a-tramites">
                         <div>
                             <img class="Llave-hold--a-tramites__im" src="./assets/img/logo-Llave.svg" alt="Llave MX">
                         </div>
                         <div>
-                            <div class="sh0r">Accede a trámites y servicios del gobierno</div>
+                            <div class="sh0r">Accede de manera segura a trámites y<br> servicios del gobierno</div>
                             <div class="botonera--start botonera--responsiva">
                                 <a class="boton__secundario" href="#">Crear cuenta</a>
                                 <a class="boton__primario" href="#">Iniciar sesión</a>
                             </div>
                         </div>
                     </div>
-                </section>
-                <div class="ver-mas mt--48">
-                    <h2 class="mb--32">Conoce la ventanilla única</h2>
-                    <a class="ver-mas--link" href="#"><span>Ver más</span> <img class="icono--principal"
-                            src="./assets/icons/chevron--right.svg" alt=""></a>
-                </div>
-                <!-- SLIDER -->
-                <div class="slider" role="region" aria-label="Carrusel de promociones" aria-roledescription="carrusel">
-                    <div class="slider__track" id="sliderTrack">
-
-                        <div class="slider__slide slider__slide--active slider__slide--transparent" role="group"
-                            aria-roledescription="diapositiva" aria-label="Diapositiva 1 de 3">
-                            <picture>
-                                <source media="(max-width: 767.9px)" srcset="./assets/img/hold1.jpg">
-                                <img src="./assets/img/hold1.jpg" alt="Slide 1" class="slider__img">
-                            </picture>
-                            <div class="slider--text">En Tlaxcala honran a sus raíces y difuntos</div>
-                        </div>
-                        <div class="slider__slide  slider__slide--transparent" role="group"
-                            aria-roledescription="diapositiva" aria-label="Diapositiva 2 de 3">
-                            <picture>
-                                <source media="(max-width: 767.9px)" srcset="./assets/img/hold2.jpg">
-                                <img src="./assets/img/hold2.jpg" alt="Slide 2" class="slider__img">
-                            </picture>
-                            <div class="slider--text">#SENASICA realiza su labor para proteger al ganado del Gusano Barrenador</div>
-                        </div>
-                        <div class="slider__slide slider__slide--transparent" role="group"
-                            aria-roledescription="diapositiva" aria-label="Diapositiva 3 de 3">
-                            <picture>
-                                <source media="(max-width: 767.9px)" srcset="./assets/img/hold1.jpg">
-                                <img src="./assets/img/hold1.jpg" alt="Slide 3" class="slider__img">
-                            </picture>
-                            <div class="slider--text">#SENASICA realiza su labor para proteger al ganado del Gusano Barrenador</div>
-                        </div>
-                    </div>
-                    <div class="slider-controls">
-                        <button id="prevBtn" class="slider-arrow" aria-label="Anterior"><img class="icono--principal"
-                                src="./assets/img/arrowLeft.svg" alt=""></button>
-                        <button id="nextBtn" class="slider-arrow" aria-label="Siguiente"><img class="icono--principal"
-                                src="./assets/img/arrowRight.svg" alt=""> </button>
-                    </div>
-                    <div class="slider__dots" id="sliderDots" role="tablist" aria-label="Seleccionar diapositiva">
-                        <button class="slider__dot slider__dot--active" role="tab" aria-selected="true"
-                            aria-label="Diapositiva 1"></button>
-                        <button class="slider__dot" role="tab" aria-selected="false"
-                            aria-label="Diapositiva 2"></button>
-                        <button class="slider__dot" role="tab" aria-selected="false"
-                            aria-label="Diapositiva 3"></button>
-                    </div>
-                </div>
-                <section class="faq rowgap--16">
-                    <h2>Preguntas frecuentes</h2>
-                    <details class="cajaBasica--16">
-                        <summary class="sh1sb">¿Cómo actualizo los medios de contacto en mi perfil de Llave MX?<span
-                                class="details__flecha"></span>
-                        </summary>
-                        <div class="details__caja">
-                            <ul>
-                                <li>Entra a <a href="#">LlaveMx </a> y accede a tu cuenta</li>
-                                <li>Ingresa el número de celular o correo electrónico que quieras actualizar</li>
-                                <li>Guarda los cambios</li>
-                                <li>Recibirás un enlace para verificar tu nuevo número de celular o correo electrónico
-                                    actualizados, consulta más información dando <a href="">clic aquí</a></li>
-                            </ul>
-                        </div>
-                    </details>
-                </section>
-                <div class="logo--center mb--32 mt--64">
-                    <img src="./assets/img/Logo-SADER.png" alt="Secretaría de Agricultura y Desarrollo Rural">
-                </div>
-                <section class="contacto rowgap--16 mb--64">
-                    <details class="cajaBasica--16">
-                        <summary class="sh1sb">Medios de contacto<span class="details__flecha"></span>
-                        </summary>
-                        <div class="details__caja mt--16">
-                            <div class="fila--mix-4-8">
-                                <div>
-                                    <strong class="b1sb">Coordinación Ganadera</strong>
-                                    <ul>
-                                        <li>
-                                            <img class="icono--principal" src="./assets/icons/ico-user.svg" alt="">
-                                            Lic. Guadalupe Griselda Peralvillo Guzmán
-                                        </li>
-                                        <li>
-                                            <img class="icono--principal" src="./assets/icons/ico-phone.svg" alt="">
-                                            55 3871 1000 ext. 40179
-                                        </li>
-                                        <li>
-                                            <img class="icono--principal" src="./assets/icons/ico-email.svg" alt="">
-                                            <a href="#">guadalupe.peralvillo@<wbr>agricultura.gob.mx</a>
-                                        </li>
-                                    </ul>
-                                </div>
-                                <div class="b-left">
-                                    <strong class="b1sb">Trámites asignados</strong>
-                                    <ul>
-                                        <li>Aviso previo de constitución de una organización ganadera -
-                                            AGRICULTURA-02-003
-                                        </li>
-                                        <li>Inscripción de constitución de organizaciones ganaderas, generales,
-                                            especializadas y
-                                            uniones - AGRICULTURA-02-004</li>
-                                        <li>Solicitud de registro de modificaciones a las inscripciones en el Registro
-                                            Nacional
-                                            de Organismos Ganaderos - AGRICULTURA-02-005</li>
-                                        <li>Solicitud de expedición de constancias registrales y copias certificadas de
-                                            documentos que obran en la custodia del Registro Nacional Agropecuario -
-                                            AGRICULTURA-02-008</li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="fila--mix-4-8">
-                                <div>
-                                    <strong class="b1sb">Registro agrícola</strong>
-                                    <ul>
-                                        <li>
-                                            <img class="icono--principal" src="./assets/icons/ico-user.svg" alt="">
-                                            Lic. Alberto Francisco Espinosa Razo
-                                        </li>
-                                        <li>
-                                            <img class="icono--principal" src="./assets/icons/ico-phone.svg" alt="">
-                                            55 3871 1000 ext. 40170
-                                        </li>
-                                        <li>
-                                            <img class="icono--principal" src="./assets/icons/ico-email.svg" alt="">
-                                            <a href="#">alberto.espinosa@<wbr>agricultura.gob.mx</a>
-                                        </li>
-                                    </ul>
-                                </div>
-                                <div class="b-left">
-                                    <strong class="b1sb">Trámites asignados</strong>
-                                    <ul>
-                                        <li>Aviso previo de constitución de una organización ganadera -
-                                            AGRICULTURA-02-006
-                                        </li>
-                                        <li>Solicitud de registro de modificaciones a las inscripciones en el Registro
-                                            de Organismos Agrícolas - AGRICULTURA-02-007</li>
-                                        <li>Solicitud de expedición de constancias registrales y copias certificadas de
-                                            documentos que obran en la custodia del Registro Nacional Agropecuario -
-                                            AGRICULTURA-02-008</li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="fila--mix-4-8">
-                                <div>
-                                    <strong class="b1sb">Coordinación Cañera</strong>
-                                    <ul>
-                                        <li>
-                                            <img class="icono--principal" src="./assets/icons/ico-user.svg" alt="">
-                                            Lic. Gerardo Román Bustos Hernández
-                                        </li>
-                                        <li>
-                                            <img class="icono--principal" src="./assets/icons/ico-phone.svg" alt="">
-                                            55 3871 1000 ext. 40172
-                                        </li>
-                                        <li>
-                                            <img class="icono--principal" src="./assets/icons/ico-email.svg" alt="">
-                                            <a href="#">gerardo.bustos@<wbr>agricultura.gob.mx</a>
-                                        </li>
-                                    </ul>
-                                </div>
-                                <div class="b-left">
-                                    <strong class="b1sb">Trámites asignados</strong>
-                                    <ul>
-                                        <li>Certificación de padrón de abastecedores ingenios azucareros, afiliaciones y
-                                            renuncias de abastecedores caña de azúcar - AGRICULTURA-02-009
-                                        </li>
-                                        <li>Registro de una sociedad y/o asociación como organización local de
-                                            abastecedores de caña de azúcar - AGRICULTURA-02-010</li>
-                                        <li>Solicitud de expedición de constancias registrales y copias certificadas de
-                                            documentos que obran en la custodia del Registro Nacional Agropecuario -
-                                            AGRICULTURA-02-008</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </details>
                 </section>
             </div>
 

@@ -2,7 +2,9 @@
 @import "base/_tema-guinda.css";
 @import "base/_color.css";
 @import "base/_normalize.css";
+@import "base/_fonts.css";
 @import "base/_config.css";
+@import "base/_fuente-responsiva.css";
 @import "base/_layout.css";
 @import "base/_accesibilidadGobMx.css";
 @import "base/_filas-columnas.css";

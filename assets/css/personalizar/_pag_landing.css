@@ -9,6 +9,13 @@
     clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
     position:absolute;
 }
+.home-header--background::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url('../../img/BgTxtr.png');
+    opacity: 0.8;
+}
 
 .home-header-cont { 
     color: var(--neutro100);
@@ -26,7 +33,16 @@
 summary.h2b, summary.sh1sb {
     margin: 0;
 }
-
+.scc-objetivos {
+    background-color: var(--neutro300);
+}
+.scc-objetivos--ul {
+    list-style-position: inside;
+    padding-left: 0;
+}
+.scc-objetivos--ul li::marker {
+    color: var(--principal);
+}
 .tramites details li, .tramites .details__caja1 li {
     display: flex;
     align-items: center;
@@ -40,6 +56,31 @@ summary.h2b, summary.sh1sb {
 }
 .tramites .boton__primario {
     min-width: 8.9rem;
+}
+.ico-tramites {
+    width: 3rem;
+    padding-top: 1.5rem;
+}
+.ico-ir {
+    width: 3rem;
+}
+.scc-tramites {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    align-items: center;
+}
+.tramites__requisitos {
+    border-left: 1px solid var(--neutro400);
+    padding-left: 2rem;
+    height: 100%;
+}
+.tramites__requisitos li {
+    list-style: none;
+}
+.tramites__requisitos li li {
+    list-style: disc;
+    margin-left: 2rem;
 }
 .faq summary {
     margin-bottom: 0;
@@ -120,7 +161,7 @@ summary.h2b, summary.sh1sb {
     text-align: center;
 }
 .Llave-hold {
-    padding-top: 128px;
+    padding-top: 60px;
     background: url(./../../img/fondo-Llave.jpg) repeat-x;
 }
 .ver-mas {
@@ -145,6 +186,9 @@ summary.h2b, summary.sh1sb {
     padding: 0 1rem;
 }
 .header-img img {border-radius: 1rem;}
+.header-lista {
+    padding-top: 6rem;
+}
 @media (max-width:900px) {
     .Llave-RNA { 
         flex-direction: column;
@@ -168,11 +212,14 @@ summary.h2b, summary.sh1sb {
 
 @media (max-width:767.9px) {
     .home-header {flex-direction: column; height: auto; min-height:unset; margin-top: 3rem; padding-top: 2rem; align-items: flex-start; }
-    .home-header-cont {text-align:center; margin-top:0;}
+    .home-header-cont {text-align:left; margin-top:0;}
     .header-img img { width: 100%; }
     .home-header-cont h1 {
         text-align: left;
     }
+    .lista-tramites .dflex--between,
+    .tramites .dflex--between,
+    .tramites__details .dflex--between { flex-direction: column;}
     .home-header-cont .h1m {
         text-align: left;
         font-size: 2rem;
@@ -211,4 +258,8 @@ summary.h2b, summary.sh1sb {
         background-image: url(../../img/nubes.png), linear-gradient(180deg, rgba(0, 42, 83, 1) 30%, rgba(33, 169, 216, 1) 90%); background-position:bottom;}
     .c-visa-electronica__avion { position:static; height:200px;}
     .c-visa-electronica__avion img { position:relative; width:100%; bottom:-90px}
+    .home-header--background { height: 400px;}
+    .p--40 { padding: 10px;}
+    .Llave-hold--text { padding: 0 1rem;}
+    .filtros-tit { flex-direction: column;}
 }

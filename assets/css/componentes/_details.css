@@ -1,5 +1,17 @@
 /* Limpia el SUMMARY*/
-summary { cursor: pointer; list-style-type:none; display:flex; align-items:center; gap:8px; user-select: none; display:flex; align-items:center; justify-content: space-between;}
+summary { 
+  cursor: pointer; 
+  list-style-type:none; 
+  display:flex; 
+  align-items:center; 
+  gap:8px; 
+  user-select: none; 
+  align-items:center; 
+  justify-content: center;
+}
+.tramites__details--toggle {
+  color: var(--pguinda800);
+}
 
 /* Muestra/Oculta cuando se Abre/Cierra Details*/
 details .openShow { display:none}           /*Oculto en Details cerrado*/

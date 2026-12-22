@@ -4,13 +4,13 @@ html, body { height: 100%; background-color:var(--neutro200); color:var(--neutro
 
 :root {
 	--MaxWidth:1440px; /*anchura máxima*/
-    --bodyTop:75px; /*padding para librar el header sticky*/
+    --bodyTop:52px; /*padding para librar el header sticky*/
     --subheaderTop:52px; /*padding para librar el subheader sticky*/
     --sndAside:146px; /*ancho del menú del SND*/
     --sndMenucont:225px; /*ancho del menu contextual de SND*/
 }
 @media (max-width:767.98px) { 
-    :root { --bodyTop:56px}
+    :root { --bodyTop:37px}
 }
 
 /* GRID */ 
@@ -61,6 +61,7 @@ footer { grid-area:footer;}
 .footer { background:var(--principal);}
 
 /* HEADER */
+.landing .mexico { padding: 4px 16px;}
 .mexico { align-items:center; position:fixed; width:100%; top:0; z-index:12; padding:12px 16px;}
 .mexico__contenedor { display:flex; max-width:var(--MaxWidth); margin:auto;}
 .mexico__escudo { flex-grow:1; text-align:start;}
@@ -73,7 +74,7 @@ a.mexico__a:visited { color:#FFF; text-decoration:none;}
 .mexico__summary { list-style-type:none;}
 
 /* SUBHEADER */
-.subheader { min-height:52px; padding:4px 16px; background:var(--gama950); position:fixed; width:100%; z-index: 11; }
+.subheader { min-height:52px; padding:14px 16px 2px; background:var(--gama950); position:fixed; width:100%; z-index: 11; }
 .subheader__contenedor { max-width:var(--MaxWidth); margin:0 auto; padding:0; display:flex; flex-direction:row; justify-content: flex-end; column-gap:16px; position: unset;align-items: center;}
 .subheader__contenedor--betweeen { justify-content:space-between;}
 .subheader__marca { flex-grow:1; display:flex; align-items: center; justify-content:space-between; }

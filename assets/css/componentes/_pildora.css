@@ -21,7 +21,7 @@
 [class*="pildora--error"] { --pildora-color: var(--rojo500); border-color: var(--pildora-color); background-color: var(--rojo100);}
 [class*="pildora--alerta"] { --pildora-color: var(--alerta); border-color: var(--pildora-color); background-color: var(--amarillo100);}
 [class*="pildora--info"] { --pildora-color: var(--info); border-color: var(--pildora-color); background-color: var(--azul100);}
-[class*="pildora--purple"] { --pildora-color: var(--purple); border-color: var(--pildora-color); background-color: var(--morado100);}
+[class*="pildora--purple"] { --pildora-color: var(--purple); border-color: var(--pildora-color); background-color: var(--morado100); color: var(--purple);}
 [class*="pildora--neutro"] { --pildora-color: var(--neutro700); border-color: var(--pildora-color); background-color: var(--neutro300);}
 [class*="pildora--orange"] { --pildora-color: var(--orange); border-color: var(--pildora-color); background-color: var(--orange100);}
 [class*="pildora--naranja"] { --pildora-color: var(--naranja500); border-color: var(--pildora-color); background-color: var(--naranja100);}

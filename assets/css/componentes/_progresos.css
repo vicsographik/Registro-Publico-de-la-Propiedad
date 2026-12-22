@@ -40,6 +40,16 @@ progress { background-color:var(--neutro400);}
 .progresoBar__barra--90:before { width:90%;}
 .progresoBar__barra--95:before { width:95%;}
 .progresoBar__barra--100:before { width:100%;}
+.progresoStatic { background-color: var(--principal);
+    color: var(--neutro300);
+    width: 100%;
+    padding: 3rem 0 1.5rem;
+    margin-top: 4rem;
+}
+.progresoStatic .progresoPasos__header {
+    width: 90%;
+    margin: auto;
+}
 
 @media (max-width:799px) {
     .progresoBar { width:100%; margin:auto;}

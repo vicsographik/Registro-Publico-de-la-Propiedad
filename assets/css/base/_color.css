@@ -88,6 +88,7 @@
     --nativoGrisLite:#C0C0C0;
     --nativoGrisLiteActive:#C7C7C7;
     --nativoGrisLiteHover:#B5B5B5;
+    --filtrodorado600: invert(47%) sepia(14%) saturate(1907%) hue-rotate(3deg) brightness(104%) contrast(89%);
 }
 
 /*DEGRADADOS*/

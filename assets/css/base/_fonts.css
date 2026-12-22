@@ -1,0 +1,70 @@
+/*
+ * ─────────────────────────────────────────────────────────────
+ *  FUENTES VARIABLES — capacidades exclusivas
+ *  Para pesos estándar y tamaños usar _config.css
+ * ─────────────────────────────────────────────────────────────
+ */
+
+/* ── Declaración @font-face — Noto Sans Variable ─────────── */
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('../../fonts/NotoSans-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('../../fonts/NotoSans-Italic-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ── Familia alternativa ──────────────────────────────────── */
+.f--montserrat { font-family: 'Montserrat', sans-serif; }
+
+/* ── Pesos intermedios (solo posibles con fuente variable) ── */
+.f--w250 { font-weight: 250; }
+.f--w350 { font-weight: 350; }
+.f--w450 { font-weight: 450; }
+.f--w550 { font-weight: 550; }
+.f--w650 { font-weight: 650; }
+.f--w750 { font-weight: 750; }
+.f--w850 { font-weight: 850; }
+
+/* ── Animación automática light → bold (keyframes) ─────────── */
+@keyframes f-weight-light-to-bold {
+  0%   { font-weight: 300; }
+  100% { font-weight: 700; }
+}
+
+.f--anim-light-to-bold {
+  font-weight: 300;
+  display: inline-block;
+}
+
+.f--anim-light-to-bold:hover {
+  animation: f-weight-light-to-bold 1.8s ease-in-out infinite alternate;
+}
+
+/* ── Transición de peso en hover (solo fuente variable) ───── */
+.f--w-hover-bold {
+  transition: font-weight 0.2s ease, letter-spacing 0.2s ease;
+}
+.f--w-hover-bold:hover {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.f--w-hover-black {
+  transition: font-weight 0.2s ease;
+}
+.f--w-hover-black:hover {
+  font-weight: 900;
+}
+
+.enfatizar:hover {
+  color: red;
+}

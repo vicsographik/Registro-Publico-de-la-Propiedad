@@ -307,9 +307,12 @@ ul.listaBasica.listaBasica--terciaria li::marker { color:var(--neutro600)}
 .pt--24 { padding-top:24px;}
 .pt--28 { padding-top:28px;}
 .pt--32 { padding-top:32px;}
+.pt--36 { padding-top:32px;}
 .pt--40 { padding-top:40px;}
 .pt--48 { padding-top:48px;}
 .pt--64 { padding-top:64px;}
+.pt--128 { padding-top:128px;}
+.pt--200 { padding-top:200px;}
 
 /*bottom*/
 .pb--0  { padding-bottom:0;}

@@ -1,8 +1,9 @@
+c
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
-    <title>Registro Nacional Agropecuario</title>
+    <title>Registro Público de la Propiedad</title>
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -71,7 +72,7 @@
                                     <a href="#" class="navHeader__a">Inicio</a>
                                 </li>
                                 <li class="navHeader__li">
-                                    <a href="#" class="navHeader__a" aria-current="page">Trámites y servicios</a>
+                                    <a href="#" class="navHeader__a" aria-current="page">Catálogo de trámites</a>
                                 </li>
                             </ul>
                         </nav>
@@ -315,300 +316,132 @@
                 </div>
             </section>
         </header>
-
-        <!-- ASIDE -->
-        <!-- menuMain -->
-        <nav class="menuMain" aria-label="Navegación principal" id="menuMain">
-            <button type="button" aria-controls="menuMain" aria-expanded="true" aria-haspopup="menu"
-                class="menuMain__gatillo" id="menuMain__gatillo">
-                <span class="oculto">Mostrar menú</span>
-                <svg class="menuMain__gatilloIco" focusable="false" aria-hidden="true"
-                    preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path d="M10 16L20 6 21.4 7.4 12.8 16 21.4 24.6 20 26z"></path>
-                </svg>
-            </button>
-            <div class="menuMain__header">
-                <div class="menuMain__headerCont">Registro Nacional Agropecuario</div>
-                <div class="menuMain__txt ">Ventanilla de trámites</div>
-            </div>
-            <ul class="menuMain__lista">
-                <li class="menuMain__item">
-                    <a href="#" class="menuMain__link menuMain__linkSm">
-                        <img src="assets/icons/document.svg" alt="" aria-hidden="true" class="menuMain__icono">
-                        <span class="menuMain__txt">Mis trámites</span>
-                    </a>
-                </li>
-                <li class="menuMain__item">
-                    <a href="#" class="menuMain__link menuMain__linkSm" aria-current="page">
-                        <img src="assets/icons-base/ico-afiliaciones.svg" alt="" aria-hidden="true"
-                            class="menuMain__icono">
-                        <span class="menuMain__txt">Afiliaciones</span>
-                    </a>
-                </li>
-                <li class="menuMain__item">
-                    <a href="#" class="menuMain__link menuMain__linkSm">
-                        <img src="assets/icons/ico-user.svg" alt="" aria-hidden="true" class="menuMain__icono">
-                        <span class="menuMain__txt">Mi perfil</span>
-                    </a>
-                </li>
-                <li class="menuMain__item menuMain__item--mas">
-                    <button class="menuMain__link" id="menuMovil__gatillo" aria-expanded="false">
-                        <img src="assets/icons/overflow-menu--horizontal.svg" alt="" aria-hidden="true"
-                            class="menuMain__icono">
-                        <span class="menuMain__txt">Más</span>
-                    </button>
-                </li>
-
-            </ul>
-
-            <div class="menuMovil menuMovil--colapsado" id="menuMovil">
-                <button type="button" class="menuMovil__gatilloTop" id="menuMovil__gatilloTop">
-                    <span class="oculto">Cerrar</span>
-                    <img src="assets/icons/close.svg" alt="" aria-hidden="true" class="">
-                </button>
-                <hr class="hr">
-                <div class="menuMovil__tit">Mis trámites y servicios</div>
-                <ul class="menuMovil__list">
-                    <li class="menuMovil__item">
-                        <a href="#" class="menuMovil__link">
-                            <img src="assets/icons/document.svg" alt="" aria-hidden="true" class="ico--blanco--24">
-                            <span class="menuMain__txt">Ventanilla digital</span>
-                        </a>
-                    </li>
-                </ul>
-                <hr class="hr">
-                <div class="menuMovil__tit">Registro Nacional Agropecuario</div>
-                <ul class="menuMovil__list">
-                    <li class="menuMovil__item">
-                        <a href="#" class="menuMovil__link">
-                            <img src="assets/icons-base/home.svg" alt="" aria-hidden="true" class="ico--blanco--24">
-                            <span class="menuMain__txt">Inicio</span>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-
         <!-- MAIN -->
         <main id="mainContent">
-            <form action="">
-                <!-- Bóton cancelar -->
-                <a href="#" class="boton__link mb--32 mt--16">
-                    <img src="./assets/icons-base/arrow-left.svg" alt="">
-                    Cancelar y salir
-                </a>
-                <!-- Pasos para completar el trámite -->
-                <section class="progresoPasos">
-                    <div class="cajaAvance__info mb--8">
-                        <span class="cajaAvance__subtit b1sb">AGRICULTURA-02-09</span>
-                    </div>
-                    <div class="progresoPasos__header">
-                        <p class="progresoPasos__tit">Certificación de padrón de abastecedores ingenios azucareros,
-                            afiliaciones y renuncias de abastecedores de caña de azúcar</p>
-                    </div>
-                    <div class="progresoPasos__pasos">
-                        <div class="progresoPasos__item--encendido">
-                            <div class="progresoPasos__pasoBar"></div>
-                            <div class="progresoPasos__pasoTxt">
-                                <div class="progresoPasos__pasoTxtInfo">Datos de afiliación</div>
-                                <div class="progresoPasos__pasoTxtAvance">Paso 1 de 3</div>
-                            </div>
-                        </div>
-                        <div class="progresoPasos__item--encendido">
-                            <div class="progresoPasos__pasoBar"></div>
-                            <div class="progresoPasos__pasoTxt">
-                                <div class="progresoPasos__pasoTxtInfo">Datos para notificaciones</div>
-                                <div class="progresoPasos__pasoTxtAvance">Paso 2 de 3</div>
-                            </div>
-                        </div>
-                        <div class="progresoPasos__item--encendido">
-                            <div class="progresoPasos__pasoBar"></div>
-                            <div class="progresoPasos__pasoTxt">
-                                <div class="progresoPasos__pasoTxtInfo">Documentación requerida</div>
-                                <div class="progresoPasos__pasoTxtAvance">Paso 3 de 3</div>
-                            </div>
+            <section class="progresoPasos mt--16 dflex--between">
+                <div class="progresoPasos__header">
+                    <div class="dflex--between">
+                        <h1 class="sh0sb mb--2">Anotaciones de Registros y Cancelaciones</h1>
+                        <div class="pildora pildora--purple">
+                            <img class="icono--morado500" src="assets/icons/ico-hibrido.svg" alt="">Híbrido
                         </div>
                     </div>
-                </section>
-                <div class="cajaBasica--32 rowgap--24 mb--32">
+                    <p class="b1 mt--16 mb--32">Es el asiento registral adicional que se realiza en los márgenes de un
+                        registro
+                        previamente
+                        inscrito, con el propósito de agregar información complementaria o actualizar el estado legal de
+                        un bien inmueble o mueble registrado.</p>
+                </div>
+            </section>
+            <section class="tramites__details rowgap--16">
+                <div class="cajaBasica--32 rowgap--8">
+                    <div class="dflex--between">
+                        <h3 class="sh1sb">¡Estás por iniciar tu trámite!</h3>
+                    </div>
                     <div>
-                        <h2 class="sh0m">Documentación requerida</h2>
-                        <p>Carga los siguientes documentos: identificación oficial de la persona que realiza la
-                            solicitud y documento que respalde el tipo de parcela.</p>
+                        <p class="mt--8 b1">Desde tu bandeja podrás consultar el avance y continuar con los pasos
+                            pendientes.
+                            A medida que avances, el sistema marcará cada etapa completada y te avisará cuando sea
+                            momento de realizar el siguiente paso o de descargar tus documentos.</p>
                     </div>
-                    <p><span class="form__requerido">*</span> <em>Campos obligatorios</em></p>
-                    <div>
-                        <!--Estado inicial del cargador
+                    <div class="aviso aviso--info borde--no mb--24">
+                <svg class="aviso__icon" focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17 22L17 14 13 14 13 16 15 16 15 22 12 22 12 24 20 24 20 22 17 22zM16 8a1.5 1.5 0 101.5 1.5A1.5 1.5 0 0016 8z">
+                    </path>
+                    <path d="M16,30A14,14,0,1,1,30,16,14,14,0,0,1,16,30ZM16,4A12,12,0,1,0,28,16,12,12,0,0,0,16,4Z"></path>
+                </svg>
+                <div class="aviso__cont">
+                    Antes de iniciar, ten a la mano tu boleta predial para consultar los datos de tu predio.
+                </div>
+            </div>
+                    <div class="fila--col1 mt--32">
+                        <div>
+                            <section class="timeline01">
+                                <ol class="timeline01__ol timeline01--1440px">
+                                    <!-- aria-current="step"   // Paso actual -->
+                                    <!-- timeline01__li--hecho // Paso hecho-->
+                                    <!-- timeline01__li--off   // Paso deshabilitado-->
 
-                        <div class="cargaArchivo cargaArchivo--subir">
-                            <div class="cargaArchivoHoriz__col2">
-                                <span class="cargaArchivoHoriz__tit">Cargar o arrastrar archivo</span>
-                                <span class="cargaArchivoHoriz__desc">Formato PDF, peso máximo 5 MB</span>
-                            </div>
-                            <div class="cargaArchivoHoriz__col3">
-                                <label class="boton__secundario" for="evidencia-file">
-                                    Seleccionar archivo
-                                    <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
-                                        width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
-                                        xmlns="http://www.w3.org/2000/svg">
-                                        <path
-                                            d="M6 18L7.41 19.41 15 11.83 15 30 17 30 17 11.83 24.59 19.41 26 18 16 8 6 18zM6 8V4H26V8h2V4a2 2 0 00-2-2H6A2 2 0 004 4V8z">
-                                        </path>
-                                    </svg>
-                                </label>
-                                <input type="file" id="evidencia-file" class="form__fileInput">
-                            </div>
-                        </div> -->
-                        <!--Carga exitosa-->
+                                    <!--PASO  Identificación-->
+                                    <li class="timeline01__li" aria-current="step">
+                                        <div class="timeline01__paso">
+                                            <img src="assets/icons/ico-document.svg" alt="" class="timeline01__icono"
+                                                aria-hidden="true">
+                                        </div>
+                                        <div class="timeline01__cont">
+                                            <div class="timeline01__header">
+                                                <div class="timeline01__hgroup">
+                                                    <h2 class="timeline01__tit b1sb">Solicitud del trámite</h2>
+                                                    <p class="timeline01__desc b1">Completa la información necesaria
+                                                        para generar tu solicitud.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="timeline01__li timeline01__li">
+                                        <div class="timeline01__paso">
+                                            <img src="assets/icons/ico-revision.svg" alt="" class="timeline01__icono"
+                                                aria-hidden="true">
+                                        </div>
+                                        <div class="timeline01__cont">
 
-                        <label id="label-identificacion" for="fileAnexoA" class="form__label mb--16">
-                            Identificación oficial vigente
-                            <span class="form__requerido" aria-hidden="true">*</span>
-                        </label>
+                                            <div class="timeline01__header">
+                                                <div class="timeline01__hgroup">
+                                                    <h2 class="timeline01__tit b1sb">Revisión y cálculo de derechos
+                                                    </h2>
+                                                    <p class="timeline01__desc b1">Evaluaremos tu solicitud y te
+                                                        notificaremos el monto a pagar para continuar con el
+                                                        proceso.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="timeline01__li timeline01">
+                                        <div class="timeline01__paso">
+                                            <img src="assets/icons/ico-pago.svg" alt="" class="timeline01__icono"
+                                                aria-hidden="true">
+                                        </div>
+                                        <div class="timeline01__cont">
 
-                        <div class="cargaArchivo cargaArchivo--exito" aria-labelledby="label-identificacion">
-
-                            <div class="cargaDoble__Excol1">
-                                <img src="assets/icons-base/carga-exito.svg" alt="" aria-hidden="true">
-                            </div>
-
-                            <div class="cargaDoble__Excol2">
-                                <span class="cargaDoble__Doc" id="doc-actual">Presentacion proyecto.pdf</span>
-                                <span class="cargaDoble__msjExito" role="status">Carga exitosa</span>
-                            </div>
-
-                            <div class="cargaDoble__Excol3">
-                                <div class="form__grupo">
-                                    <label class="boton__link" for="fileAnexoA" aria-label="Reemplazar archivo actual">
-                                        <span class="hidden--sm" aria-hidden="true">Reemplazar</span>
-                                        <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
-                                            width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
-                                            xmlns="http://www.w3.org/2000/svg">
-                                            <path
-                                                d="M12 10H6.78A11 11 0 0127 16h2A13 13 0 006 7.68V4H4v8h8zM20 22h5.22A11 11 0 015 16H3a13 13 0 0023 8.32V28h2V20H20z">
-                                            </path>
-                                        </svg>
-                                    </label>
-                                    <input type="file" id="fileAnexoA" name="fileAnexoA" class="form__fileInput"
-                                        required aria-describedby="doc-actual">
-                                </div>
-
-                                <button type="button" class="boton__link" aria-label="Ver archivo cargado">
-                                    <span class="hidden--sm" aria-hidden="true">Ver archivo</span>
-                                    <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
-                                        width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
-                                        xmlns="http://www.w3.org/2000/svg">
-                                        <path
-                                            d="M30.94,15.66A16.69,16.69,0,0,0,16,5,16.69,16.69,0,0,0,1.06,15.66a1,1,0,0,0,0,.68A16.69,16.69,0,0,0,16,27,16.69,16.69,0,0,0,30.94,16.34,1,1,0,0,0,30.94,15.66ZM16,25c-5.3,0-10.9-3.93-12.93-9C5.1,10.93,10.7,7,16,7s10.9,3.93,12.93,9C26.9,21.07,21.3,25,16,25Z">
-                                        </path>
-                                        <path
-                                            d="M16,10a6,6,0,1,0,6,6A6,6,0,0,0,16,10Zm0,10a4,4,0,1,1,4-4A4,4,0,0,1,16,20Z">
-                                        </path>
-                                    </svg>
-                                </button>
-                            </div>
-                        </div>
-                        <!--Carga fallida
-
-                        <div class="cargaArchivo cargaArchivo--error">
-                            <div class="cargaDoble__Excol1">
-                                <img src="assets/icons-base/cargar--error.svg" alt="" aria-hidden="true">
-                            </div>
-                            <div class="cargaDoble__Excol2">
-                                <span class="cargaDoble__Doc">DocumentoConUnNombreLargo.pdf</span>
-                                <span class="cargaDoble__msjError">Carga fallida, inténtalo de nuevo</span>
-                            </div>
-                            <div class="cargaDoble__Excol3">
-                                <div class="form__grupo">
-                                    <label class="boton__link" for="fileEscrituraError">
-                                        <span class="hidden--sm">Intentar de nuevo</span>
-                                        <img src="assets/icons-base/cargar-doc.svg" alt="" aria-hidden="true">
-                                    </label>
-                                    <input type="file" id="fileEscrituraError" class="form__fileInput">
-                                </div>
-                            </div>
-                        </div>-->
-
-
-                        <label id="label-parcela" for="fileParcela" class="form__label  mt--32 mb--16">
-                            Documento de tipo de parcela
-                            <span class="form__requerido" aria-hidden="true">*</span>
-                        </label>
-
-                        <div class="cargaArchivo cargaArchivo--exito" aria-labelledby="label-parcela">
-
-                            <div class="cargaDoble__Excol1">
-                                <img src="assets/icons-base/carga-exito.svg" alt="" aria-hidden="true">
-                            </div>
-
-                            <div class="cargaDoble__Excol2">
-                                <span class="cargaDoble__Doc" id="doc-parcela-actual">Certificado_Parcelario.pdf</span>
-                                <span class="cargaDoble__msjExito" role="status">Carga exitosa</span>
-                            </div>
-
-                            <div class="cargaDoble__Excol3">
-                                <div class="form__grupo">
-                                    <label class="boton__link" for="fileParcela"
-                                        aria-label="Reemplazar documento de parcela">
-                                        <span class="hidden--sm" aria-hidden="true">Reemplazar</span>
-                                        <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
-                                            width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
-                                            xmlns="http://www.w3.org/2000/svg">
-                                            <path
-                                                d="M12 10H6.78A11 11 0 0127 16h2A13 13 0 006 7.68V4H4v8h8zM20 22h5.22A11 11 0 015 16H3a13 13 0 0023 8.32V28h2V20H20z">
-                                            </path>
-                                        </svg>
-                                    </label>
-                                    <input type="file" id="fileParcela" name="fileParcela" class="form__fileInput"
-                                        required aria-describedby="doc-parcela-actual">
-                                </div>
-
-                                <button type="button" class="boton__link" aria-label="Ver documento de parcela cargado">
-                                    <span class="hidden--sm" aria-hidden="true">Ver archivo</span>
-                                    <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
-                                        width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
-                                        xmlns="http://www.w3.org/2000/svg">
-                                        <path
-                                            d="M30.94,15.66A16.69,16.69,0,0,0,16,5,16.69,16.69,0,0,0,1.06,15.66a1,1,0,0,0,0,.68A16.69,16.69,0,0,0,16,27,16.69,16.69,0,0,0,30.94,16.34,1,1,0,0,0,30.94,15.66ZM16,25c-5.3,0-10.9-3.93-12.93-9C5.1,10.93,10.7,7,16,7s10.9,3.93,12.93,9C26.9,21.07,21.3,25,16,25Z">
-                                        </path>
-                                        <path
-                                            d="M16,10a6,6,0,1,0,6,6A6,6,0,0,0,16,10Zm0,10a4,4,0,1,1,4-4A4,4,0,0,1,16,20Z">
-                                        </path>
-                                    </svg>
-                                </button>
-                            </div>
+                                            <div class="timeline01__header">
+                                                <div class="timeline01__hgroup">
+                                                    <h2 class="timeline01__tit b1sb">Pago del trámite</h2>
+                                                    <p class="timeline01__desc b1">Revisa el monto y realiza tu pago
+                                                        en línea o directamente en ventanilla.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="timeline01__li timeline01">
+                                        <div class="timeline01__paso">
+                                            <img src="assets/icons/ico-resultado.svg" alt="" class="timeline01__icono"
+                                                aria-hidden="true">
+                                        </div>
+                                        <div class="timeline01__cont">
+                                            <div class="timeline01__header">
+                                                <div class="timeline01__hgroup">
+                                                    <h2 class="timeline01__tit b1sb">Entrega de resultado</h2>
+                                                    <p class="timeline01__desc b1">Descarga o recoge tus documentos.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ol>
+                            </section>
                         </div>
                     </div>
                 </div>
-                <div class="cajaBasica--32 rowgap--24 mb--32">
-                    <div class="form__grupo">
-                        <label for="form-020" class="form__label">
-                            <input id="form-020" class="form__checkbox" type="checkbox" name="form-020">
-                            &nbsp;Acepto el <a href="#" target="_blank" rel="noopener"
-                                title="El enlace abre en ventana nueva">Aviso de privacidad simplificado</a>
-                        </label>
-                    </div>
-                </div>
-                <!-- Botonera -->
                 <div class="botonera--end botonera--responsiva mt--32">
-                    <button type="submit" class="boton__secundario">
-                        <img src="./assets/icons-base/arrow-left.svg" alt="">
-                        Volver
-                    </button>
-                    <button type="submit" class="boton__primario">
-                        Enviar
-                    </button>
-                </div>
-            </form>
-            <button style="background:yellow; margin:3rem;" onclick="window.modal_01.showModal();">Abrir ventana
-                modal <b>¿Confirmar solicitud de afiliación?</b></button> <br>
-            <button style="background:yellow; margin:3rem;" onclick="window.modal_02.showModal();">Abrir ventana
-                modal <b>Firmar solicitud de afiliación</b></button> <br>
-            <button style="background:yellow; margin:3rem;" onclick="window.modal_03.showModal();">Abrir ventana
-                modal <b>Confirmación de envío</b></button>
+          <button type="submit" class="boton__secundario">
+            <img src="assets/icons-base/arrow-left.svg" alt=""> Regresar
+          </button>
+          <button type="submit" class="boton__primario">
+            Continuar
+          </button>
+        </div>
+            </section>
         </main>
-
         <!-- FOOTER -->
         <footer class="footer">
             <div class="footer__contenedor">
@@ -758,155 +591,15 @@
                 </div>
             </div>
         </footer>
-        <dialog class="dialog__dminimal dialog--center" id="modal_01">
-            <header class="dminimal__header dminimal__header--cerrar">
-                <img src="././assets/icons-base/warning.svg" style="width: 2em;" alt="" class="mb--16">
-            </header>
-            <div class="dminimal__body">
-                <p class="b1sb mb--8">Confirmar solicitud de afiliación</p>
-                <p class="m--0">¿Deseas afiliarte a la organización <br>
-                    <strong>Cañeros de Guadalupe</strong>?
-                </p>
-            </div>
-            <footer class="dminimal__footer">
-                <button class="boton__secundario boton--100" onclick="window.modal_01.close();">Cancelar</button>
-                <button class="boton__primario boton--100" onclick="window.modal_01.close();">Confirmar</button>
-            </footer>
-        </dialog>
-        <dialog class="dialog__dminimal dialog--center" id="modal_02">
-            <header class="dminimal__header dminimal__header--cerrar">
-                <img src="././assets/icons-base/ico-edit.svg" style="width: 2em;" alt="" class="mb--16">
-            </header>
-            <div class="dminimal__body">
-                <p class="b1sb mb--8">Cañeros de azúcar y piloncillo</p>
-                <p class="m--0">La solicitud no podrá modificarse después de firmarse.</p>
-
-                <div class="mt--32">
-                    <label id="label-certificado" for="evidencia-file" class="form__label">
-                        <span class="form__requerido" aria-hidden="true">*</span>
-                        Certificado (.cer)
-                    </label>
-                    <div class="cargaArchivo cargaArchivo--subir" aria-labelledby="label-certificado">
-                        <div class="cargaArchivoHoriz__col2">
-                            <span class="cargaArchivoHoriz__desc" id="desc-carga-certificado">Carga o arrastra el
-                                archivo con extensión .cer</span>
-                        </div>
-                        <div class="cargaArchivoHoriz__col3">
-                            <label class="boton__secundario" for="evidencia-file"
-                                aria-label="Seleccionar archivo para Certificado">
-                                Seleccionar archivo
-                                <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
-                                    width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M6 18L7.41 19.41 15 11.83 15 30 17 30 17 11.83 24.59 19.41 26 18 16 8 6 18zM6 8V4H26V8h2V4a2 2 0 00-2-2H6A2 2 0 004 4V8z">
-                                    </path>
-                                </svg>
-                            </label>
-
-                            <input type="file" id="evidencia-file" name="evidencia-file" class="form__fileInput"
-                                aria-describedby="desc-carga-certificado" required>
-                        </div>
-                    </div>
-                </div>
-                <div class="mt--24">
-                    <label id="label-clave-privada" for="clave-privada-file" class="form__label">
-                        <span class="form__requerido" aria-hidden="true">*</span>
-                        Clave privada (.key)
-                    </label>
-                    <div class="cargaArchivo cargaArchivo--subir" aria-labelledby="label-clave-privada">
-                        <div class="cargaArchivoHoriz__col2">
-                            <span class="cargaArchivoHoriz__desc" id="desc-carga-key">Carga o arrastra el archivo con
-                                extensión .key</span>
-                        </div>
-                        <div class="cargaArchivoHoriz__col3">
-                            <label class="boton__secundario" for="clave-privada-file"
-                                aria-label="Seleccionar archivo para Clave privada">
-                                Seleccionar archivo
-                                <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor"
-                                    width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M6 18L7.41 19.41 15 11.83 15 30 17 30 17 11.83 24.59 19.41 26 18 16 8 6 18zM6 8V4H26V8h2V4a2 2 0 00-2-2H6A2 2 0 004 4V8z">
-                                    </path>
-                                </svg>
-                            </label>
-
-                            <input type="file" id="clave-privada-file" name="clave-privada-file" class="form__fileInput"
-                                accept=".key" aria-describedby="desc-carga-key" required>
-                        </div>
-                    </div>
-                </div>
-                <div class="form__grupo mt--24">
-                    <div class="form__header">
-                        <label for="form-004-pass" class="form__label">
-                            <span class="form__requerido" aria-hidden="true">*</span>
-                            Contraseña de clave privada
-                        </label>
-                    </div>
-
-                    <div class="form__passwordWrapper">
-                        <input type="password" id="form-004-pass" name="form-004-pass"
-                            class="form__control form__control--password" placeholder="Ingresa tu contraseña"
-                            autocomplete="current-password" aria-describedby="val-004-pass" required>
-
-                        <button type="button" class="boton__revelarPassword" aria-label="Mostrar contraseña"
-                            aria-pressed="false">
-                            <svg focusable="false" preserveAspectRatio="xMidYMid meet" fill="currentColor" width="24"
-                                height="24" viewBox="0 0 32 32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M16,6C6,6,2,16,2,16s4,10,14,10,14-10,14-10S26,6,16,6Zm0,16c-3.31,0-6-2.69-6-6s2.69-6,6-6,6,2.69,6,6-2.69,6-6,6Z">
-                                </path>
-                                <circle cx="16" cy="16" r="3"></circle>
-                            </svg>
-                        </button>
-                    </div>
-
-                    <span class="form__validar--false" id="val-004-pass" role="alert" aria-live="assertive"></span>
-                </div>
-                <div class="form__grupo mt--24">
-                    <div class="form__header">
-                        <label for="form-rfc" class="form__label">
-                            <span class="form__requerido" aria-hidden="true">*</span>
-                            RFC
-                        </label>
-                    </div>
-
-                    <input type="text" id="form-rfc" name="form-rfc" class="form__control"
-                        placeholder="Ej. VECJ880326XXX" maxlength="13" pattern="[A-Za-z0-9]{12,13}"
-                        aria-describedby="val-rfc" style="text-transform: uppercase;" required>
-
-                    <!--<span class="form__validar--false" id="val-rfc" role="alert" aria-live="assertive"></span>--> 
-                </div>
-            </div>
-            <footer class="dminimal__footer">
-                <button class="boton__secundario boton--100" onclick="window.modal_02.close();">Cancelar</button>
-                <button class="boton__primario boton--100" onclick="window.modal_02.close();">Firmar</button>
-            </footer>
-        </dialog>
-        <dialog class="dialog__dminimal dialog--center" id="modal_03">
-            <header class="dminimal__header dminimal__header--cerrar">
-                <img src="././assets/icons-base/checkmark--outline.svg" style="width: 2em;" alt="" class="mb--16">
-            </header>
-            <div class="dminimal__body">
-                <p class="b1sb mb--8">Tu solicitud ha sido firmada y enviada</p>
-                <p class="mb--16">Consulta las notificaciones de la solicitud en el correo electrónico registrado.</p>
-                <p class="m--0"><strong>Folio: AGRICULTURA02009-DD-MM-AAAA-000000</strong></p>
-            </div>
-            <footer class="dminimal__footer">
-                <button class="boton__primario boton--100" onclick="window.modal_03.close();">Aceptar</button>
-            </footer>
-        </dialog>
 
     </div>
 
     <script src="assets/js/header-footer-details.js"></script>
-    <script src="assets/js/details-deskOpen.js"></script>
     <script src="assets/js/dialog.js"></script>
     <script src="assets/js/aside-show-hide.js"></script>
     <script src="assets/js/aside-movil-height.js"></script>
     <script src="assets/js/details-cierra-onclickout.js"></script>
-    <script src="assets/js/password-reveal.js"></script>
+    <script src="assets/js/details.js"></script>
     <script src="assets/js/accesibilidad-gobmx.js"></script>
     <script src="https://framework-gb.cdn.gob.mx/gm/accesibilidad/js/gobmx-accesibilidad.min.js"></script>
 
